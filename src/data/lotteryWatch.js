@@ -73,3 +73,9 @@ export const floridaOnlyGames = [
   "Jackpot Triple Play",
   "Cash Pop"
 ];
+
+export function floridaGamesList() {
+  const games = floridaOnlyGames;
+  if (games.length < 2) return games.join("");
+  return `${games.slice(0, -1).join(", ")}, and ${games[games.length - 1]}`;
+}

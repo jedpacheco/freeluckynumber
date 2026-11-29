@@ -21,10 +21,10 @@ function CommunityPage() {
   function submitSpotlight(event) {
     event.preventDefault();
     if (!permission) {
-      setNote("Check the permission box before opening the email. We need that grant in writing.");
+      setNote("Please check the box so we know we may show this on the page.");
       return;
     }
-    setNote("Opening your email app with the fields filled in. Send the message to finish the submission.");
+    setNote("Your email app should open with the note filled in. Send it to finish.");
     window.location.href = spotlightMailto({ name, description, url, logo });
   }
 
@@ -32,67 +32,55 @@ function CommunityPage() {
     <>
       <PageHero
         title="Community spotlights"
-        subtitle="A short shelf of people and projects the owner has agreed to mention. Nothing here is an ad unit."
+        subtitle="People and projects we're glad to mention."
         label="Community"
       />
 
       <main className="container py-5">
         <section className="content-panel">
-          <h2>What this shelf is</h2>
+          <h2>About these mentions</h2>
           <p>
-            Community spotlights are a curated list. A card goes up only after a person reads the
-            submission and adds it by hand to a data file in this site. There is no account, no
-            automatic posting, and no payment button. The shelf can stay empty for a long time. Empty
-            is better than a list nobody checked.
+            Community spotlights are short notes about people and projects. We add them by hand after
+            someone writes in. There's no account and no fee, and the list can stay empty until there's
+            a good fit.
           </p>
           <p>
-            A spotlight is not an advertisement block. This page does not place the cards next to a
-            Google AdSense unit, and the cards are not styled like one. Ordinary outbound links use
-            rel="nofollow noopener". If the owner marks a listing sponsored, that link switches to
-            rel="sponsored" and the card says Sponsored, so a reader can tell the difference.
+            Most cards are ordinary mentions. If a listing is sponsored, the card says Sponsored.
           </p>
 
           <h2>Listings</h2>
           <SpotlightCards items={communitySpotlights} />
 
-          <h2>How to submit</h2>
+          <h2>How to be included</h2>
           <p>
-            The site has no backend to store a form, so a submission is an email. That is the same
-            route as the <Link to="/contact">contact page</Link>, on purpose. Write to{" "}
-            <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> with the subject "Community spotlight
-            submission".
+            Email <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>, the same address as the{" "}
+            <Link to="/contact">contact page</Link>, with the subject "Community spotlight submission".
           </p>
-          <p>Put these in the message:</p>
+          <p>Include:</p>
           <ul>
             <li>The name you want shown.</li>
             <li>A one-line description.</li>
-            <li>The URL the card should open.</li>
+            <li>The link the card should open.</li>
             <li>A logo, if you want one. A link to an image, or an attachment, is enough. A logo is optional.</li>
-            <li>
-              The permission line, which the checkbox below records: {PERMISSION_SENTENCE}
-            </li>
+            <li>Permission to show the name, description, link, and logo on this page.</li>
           </ul>
           <p>
-            The checkbox is the grant of display rights. Without it, we do not have permission to put
-            the name, description, URL, or logo on this page, so the submission stops there. Sending
-            the email does not mean the card will appear. The owner still has to approve it.
+            Check the box below if you're happy for us to show your name, description, link, and logo
+            on this page. We'll still read the note before anything appears. Sending it doesn't mean
+            the card will go up.
           </p>
 
-          <h2>What we will not list</h2>
+          <h2>What we leave off</h2>
           <p>
-            We will not list ticket sellers, gambling affiliates, or a page whose point is to send
-            someone to buy a lottery ticket. We also will not list a site we have not opened. If a
-            submission is a fit, it gets added in a later edit of the data file. Until that edit, the
-            placeholder above stays.
+            We don't list ticket sellers, or pages whose point is to send someone to buy a lottery
+            ticket. We also skip a site we haven't looked at.
           </p>
 
           <form className="spotlight-form" onSubmit={submitSpotlight}>
-            <h2>Email a submission</h2>
+            <h2>Send a note</h2>
             <p>
-              This form does not upload anything to LuckyVibe Daily. It opens a message in your email
-              app, addressed to {CONTACT_EMAIL}, with the fields and the permission sentence in the body.
-              You still press send. If email apps and forms do not get along on your device, use the
-              template link under the button. It carries the same permission sentence.
+              The button opens an email to {CONTACT_EMAIL} with what you typed. Send it from your mail
+              app to finish. If that doesn't work on your phone, use the link under the button.
             </p>
             <label className="form-label fw-bold" htmlFor="spotlight-name">Name</label>
             <input id="spotlight-name" className="form-control tool-input mb-3" value={name} onChange={(event) => setName(event.target.value)} required />
@@ -117,11 +105,10 @@ function CommunityPage() {
               <span>{PERMISSION_SENTENCE}</span>
             </label>
 
-            <button className="btn magic-button mt-3" type="submit">Open this submission in my email app</button>
+            <button className="btn magic-button mt-3" type="submit">Open this note in my email app</button>
             {note && <p className="mt-3 mb-0" role="status">{note}</p>}
             <p className="mt-3 mb-0">
-              <a href={templateMailto}>Open a blank submission email</a> if you would rather type the
-              fields yourself. The message still includes the permission sentence.
+              <a href={templateMailto}>Open a blank email</a> if you'd rather type it yourself.
             </p>
           </form>
         </section>
