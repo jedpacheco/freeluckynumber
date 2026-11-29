@@ -1,19 +1,36 @@
-// Azure App Service's Oryx copy uses rsync --delay-updates. On a second deploy
-// that rename fails for files that already exist at dist/index.html and
-// dist/404.html ("No such file or directory"), and the workflow is marked
-// failed even though new route folders were copied. A first deploy into an
-// empty dist folder succeeds. Remove the live dist tree before this build's
-// output is copied. Local builds do not have /home/site/wwwroot, so this is a
-// no-op on a developer machine and in GitHub Actions.
+// Azure App Service's Oryx copy uses rsync --delay-updates. Replacing files
+// that already exist at dist/index.html and dist/404.html fails with
+// "No such file or directory", and the workflow is marked failed. A copy into
+// an empty dist folder succeeds. Node's recursive delete hits ENOTEMPTY on
+// this file share, so move the live folder aside instead. Local builds and
+// GitHub Actions do not have /home/site/wwwroot, so this does nothing there.
+import { execSync } from "node:child_process";
 import fs from "node:fs";
 
 const target = "/home/site/wwwroot/dist";
 
+if (!fs.existsSync(target)) {
+  process.exit(0);
+}
+
+const aside = `/home/site/wwwroot/dist-retired-${Date.now()}`;
 try {
-  if (fs.existsSync(target)) {
-    fs.rmSync(target, { recursive: true, force: true });
-    console.log("Removed the previous Azure dist folder so this deploy can copy a fresh tree.");
-  }
+  fs.renameSync(target, aside);
+  console.log(`Moved the previous Azure dist folder to ${aside}.`);
 } catch (error) {
-  console.warn(`Could not remove ${target}. The deploy will still try to copy over it. ${error.message}`);
+  console.warn(`Could not move ${target} aside: ${error.message}`);
+  try {
+    execSync(`rm -rf ${target}`, { stdio: "inherit" });
+    console.log(`Removed ${target}.`);
+  } catch (rmError) {
+    console.warn(`Could not remove ${target}. The deploy will still try to copy over it. ${rmError.message}`);
+  }
+}
+
+if (fs.existsSync(aside)) {
+  try {
+    execSync(`rm -rf ${aside}`, { stdio: "inherit" });
+  } catch {
+    console.warn(`Left ${aside} in place. It is not served.`);
+  }
 }
