@@ -1,0 +1,101 @@
+# Refresh Powerball and Mega Millions numbers, then open a pull request.
+#
+# This does not deploy. The existing workflow
+# (.github/workflows/main_lucky-number-app-8403.yml) deploys the Production
+# slot on every push to main, using Azure credentials that are already stored
+# as repository secrets. A scheduled commit straight to main would publish
+# unreviewed numbers. Merging the pull request this job opens is what starts
+# that deploy, which is the existing build path (Azure runs npm run build,
+# including the prerender).
+#
+# Schedule (GitHub cron is UTC and does not follow daylight saving time):
+#   06:30 UTC = 1:30 a.m. EST / 2:30 a.m. EDT, after the evening draws
+#   13:30 UTC = 8:30 a.m. EST / 9:30 a.m. EDT
+#   18:30 UTC = 1:30 p.m. EST / 2:30 p.m. EDT
+# Powerball is 10:59 p.m. ET (Mon/Wed/Sat). Mega Millions is 11:00 p.m. ET
+# (Tue/Fri). NY Open Data often posts after the broadcast, so the morning and
+# afternoon runs are there to catch a late file.
+#
+# Secrets: none. Do not add any.
+# - NY Open Data and the YouTube RSS feed are public. No app token.
+# - The job uses the built-in GITHUB_TOKEN to push the branch results-refresh
+#   and open the pull request. It does not use the Azure login secrets.
+# The repository must allow Actions to write (Settings, Actions, General,
+# Workflow permissions: Read and write). If the organization forces read-only
+# tokens, this job cannot open the pull request until that is relaxed.
+
+name: Refresh draw results
+
+on:
+  schedule:
+    - cron: "30 6 * * *"
+    - cron: "30 13 * * *"
+    - cron: "30 18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: refresh-draw-results
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22.x"
+
+      - name: Fetch draw results
+        run: node scripts/fetch-results.mjs
+
+      - name: Open or update a pull request when the snapshot changes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- src/data/drawResults.json; then
+            echo "Draw file unchanged. No pull request."
+            exit 0
+          fi
+          cp src/data/drawResults.json /tmp/drawResults.json
+          git checkout -- src/data/drawResults.json
+          git fetch origin main
+          git checkout -B results-refresh origin/main
+          cp /tmp/drawResults.json src/data/drawResults.json
+          git add src/data/drawResults.json
+          if git diff --cached --quiet -- src/data/drawResults.json; then
+            echo "Branch already matches this snapshot."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh Powerball and Mega Millions draw results"
+          if git ls-remote --exit-code --heads origin results-refresh >/dev/null 2>&1; then
+            git fetch origin results-refresh
+            git push --force-with-lease origin HEAD:results-refresh
+          else
+            git push -u origin HEAD:results-refresh
+          fi
+          existing="$(gh pr list --head results-refresh --base main --state open --json number --jq '.[0].number')"
+          if [ -n "$existing" ]; then
+            echo "Updated pull request #$existing."
+            exit 0
+          fi
+          gh pr create --base main --head results-refresh \
+            --title "Refresh Powerball and Mega Millions results" \
+            --body "$(cat <<'EOF' | sed 's/^          //'
+          Automated refresh of `src/data/drawResults.json` from NY Open Data (Powerball `d6yy-54nr`, Mega Millions `5xaw-6ayf`) and a few recent uploads from the official Florida Lottery YouTube channel.
+
+          Merging this pull request pushes `main` and starts the existing Azure deploy workflow. Please glance at the numbers before merging. A failed download does not empty a good file; this pull request exists because the saved draws or embeds actually changed.
+
+          No new secrets are used.
+          EOF
+          )"

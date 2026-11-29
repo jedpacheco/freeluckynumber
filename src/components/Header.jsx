@@ -43,7 +43,10 @@ function Header() {
               <NavLink className="nav-link" to="/daily">Daily</NavLink>
               <NavLink className="nav-link" to="/generators">Generators</NavLink>
               <NavLink className="nav-link" to="/odds">Odds</NavLink>
+              <NavLink className="nav-link" to="/results">Results</NavLink>
+              <NavLink className="nav-link" to="/watch">Watch</NavLink>
               <NavLink className="nav-link" to="/articles">Articles</NavLink>
+              <NavLink className="nav-link" to="/community">Community</NavLink>
               <NavLink className="nav-link" to="/about">About</NavLink>
             </div>
           </div>
