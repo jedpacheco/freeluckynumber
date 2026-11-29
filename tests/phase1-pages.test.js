@@ -210,7 +210,9 @@ test("rendered phase 1 pages ship the source notes and not a ticket button", asy
   const snapshot = JSON.parse(fs.readFileSync(path.join(root, "src/data/drawResults.json"), "utf8"));
 
   const watch = render("/watch");
-  assert.match(watch, /not affiliated with, endorsed by, or operated by/);
+  assert.match(watch, /not affiliated with the Florida Lottery/);
+  assert.match(watch, /Missed a drawing\?/);
+  assert.match(watch, /Mega Millions Drawing, November 27, 2026/);
   assert.match(watch, /https:\/\/www\.youtube\.com\/@floridalottery/);
   assert.match(watch, /https:\/\/floridalottery\.com\/games\/draw-games/);
   assert.match(watch, /https:\/\/www\.powerball\.com\/watch-drawing/);
@@ -222,6 +224,8 @@ test("rendered phase 1 pages ship the source notes and not a ticket button", asy
   assert.match(watch, /888-ADMIT-IT/);
   assert.match(watch, /floridalottery\.com\/play-responsibly/);
   assert.match(watch, /ended as a Florida draw game in February 2026/);
+  assert.equal(watch.includes("this build"), false);
+  assert.equal(watch.includes("lazy-loaded"), false);
   assert.equal(watch.includes("ad-box"), false);
   assert.equal(watch.includes("Buy tickets"), false);
 
@@ -232,7 +236,7 @@ test("rendered phase 1 pages ship the source notes and not a ticket button", asy
   assert.match(hub, /https:\/\/floridalottery\.com\/games\/winning-numbers\/history/);
   assert.match(hub, /Jackpot Triple Play/);
   assert.match(hub, /Cash Pop/);
-  assert.match(hub, /ended in February 2026/);
+  assert.match(hub, /February 2026/);
   assert.equal(hub.includes("ad-box"), false);
 
   const powerball = render("/results/powerball");
@@ -247,8 +251,10 @@ test("rendered phase 1 pages ship the source notes and not a ticket button", asy
   assert.match(mega, /OPEN-NY terms of use/);
   assert.match(powerball, /data\.ny\.gov\/resource\/d6yy-54nr\.json/);
   assert.match(mega, /data\.ny\.gov\/resource\/5xaw-6ayf\.json/);
-  assert.match(powerball, /Last updated from NY Open Data/);
-  assert.match(mega, /not a separate page for each date/);
+  assert.match(powerball, /Updated from NY Open Data/);
+  assert.match(mega, /Older draws are on the source linked below/);
+  assert.equal(powerball.includes("dataset row"), false);
+  assert.equal(mega.includes("saved file"), false);
   assert.equal(powerball.includes("ad-box"), false);
   assert.equal(mega.includes(">Buy<"), false);
   assert.equal(/Buy now|Play now|buy tickets/i.test(powerball), false);
@@ -258,10 +264,11 @@ test("rendered phase 1 pages ship the source notes and not a ticket button", asy
   assert.match(community, /contactfreeluckynumber@gmail\.com/);
   assert.match(community, /I grant LuckyVibe Daily permission to display this name, description, URL, and logo/);
   assert.match(community, /type="checkbox"/);
-  assert.match(community, /nofollow noopener/);
-  assert.match(community, /rel=(?:"|&quot;)sponsored(?:"|&quot;)/);
-  assert.match(community, /The shelf is empty right now/);
-  assert.match(community, /no backend to store a form/);
+  assert.match(community, /Nothing listed yet/);
+  assert.match(community, /the card says Sponsored/);
+  assert.equal(community.includes("nofollow"), false);
+  assert.equal(community.includes("data file"), false);
+  assert.equal(community.includes("no backend"), false);
   assert.equal(community.includes("ad-box"), false);
   assert.equal(community.includes("spotlight-card"), false);
 

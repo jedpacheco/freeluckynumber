@@ -30,19 +30,19 @@ export const staticMeta = {
   },
   "/results": {
     title: `Powerball and Mega Millions Results | ${SITE}`,
-    description: "Recent Powerball and Mega Millions winning numbers copied from NY Open Data, plus links to the official Florida Lottery history for Florida-only games."
+    description: "Recent Powerball and Mega Millions winning numbers from NY Open Data, plus the official Florida Lottery history for Florida-only games."
   },
   "/results/powerball": {
     title: `Powerball Winning Numbers | ${SITE}`,
-    description: "The latest Powerball draw and recent history from the New York State Gaming Commission dataset on NY Open Data. Official drawing records control."
+    description: "The latest Powerball draw and recent winning numbers from NY Open Data. Official drawing records control."
   },
   "/results/mega-millions": {
     title: `Mega Millions Winning Numbers | ${SITE}`,
-    description: "The latest Mega Millions draw and recent history from the New York State Gaming Commission dataset on NY Open Data. Official drawing records control."
+    description: "The latest Mega Millions draw and recent winning numbers from NY Open Data. Official drawing records control."
   },
   "/community": {
     title: `Community Spotlights | ${SITE}`,
-    description: "A hand-approved shelf of community links. Submit a name, one-line description, URL and optional logo by email. Listings are not AdSense units."
+    description: "People and projects LuckyVibe Daily is glad to mention. Send a name, a one-line description, a link, and an optional logo by email."
   },
   "/about": {
     title: `About Us | ${SITE}`,

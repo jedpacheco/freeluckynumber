@@ -4,9 +4,7 @@ function SpotlightCards({ items = [] }) {
   if (!items.length) {
     return (
       <p className="spotlight-empty">
-        The shelf is empty right now, and that is on purpose. A listing appears only after the owner
-        reads a submission and adds it by hand. If you already wrote in, it is waiting for that read.
-        Yours could be the first card here.
+        Nothing listed yet. If you've already written in, thank you. Yours could be the first card here.
       </p>
     );
   }
@@ -31,9 +29,6 @@ function SpotlightCards({ items = [] }) {
               )}
             </h3>
             <p className="mb-0">{item.description}</p>
-            {item.sponsored && (
-              <p className="spotlight-disclosure mb-0">Sponsored listing. The owner marked this card as sponsored.</p>
-            )}
           </article>
         );
       })}
