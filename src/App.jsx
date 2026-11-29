@@ -21,6 +21,11 @@ import DecisionPickerPage from "./pages/tools/DecisionPickerPage.jsx";
 import LotteryNumbersPage from "./pages/tools/LotteryNumbersPage.jsx";
 import LuckyEggPage from "./pages/tools/LuckyEggPage.jsx";
 import NotFoundPage from "./pages/NotFoundPage.jsx";
+import WatchDrawingsPage from "./pages/WatchDrawingsPage.jsx";
+import ResultsHubPage from "./pages/ResultsHubPage.jsx";
+import PowerballResultsPage from "./pages/PowerballResultsPage.jsx";
+import MegaMillionsResultsPage from "./pages/MegaMillionsResultsPage.jsx";
+import CommunityPage from "./pages/CommunityPage.jsx";
 
 function App() {
   return (
@@ -33,6 +38,11 @@ function App() {
           <Route path="/daily" element={<><DailyPage /><ToolGuide id="daily" /></>} />
           <Route path="/generators" element={<GeneratorsPage />} />
           <Route path="/odds" element={<><OddsPage /><ToolGuide id="odds" /></>} />
+          <Route path="/watch" element={<WatchDrawingsPage />} />
+          <Route path="/results" element={<ResultsHubPage />} />
+          <Route path="/results/powerball" element={<PowerballResultsPage />} />
+          <Route path="/results/mega-millions" element={<MegaMillionsResultsPage />} />
+          <Route path="/community" element={<CommunityPage />} />
           <Route path="/articles" element={<ArticlesPage />} />
           <Route path="/articles/:slug" element={<ArticleDetailPage />} />
           <Route path="/contact" element={<ContactPage />} />

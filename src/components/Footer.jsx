@@ -13,6 +13,9 @@ function Footer() {
           </div>
 
           <div className="col-md-6 text-md-end">
+            <Link to="/watch" className="footer-link">Watch drawings</Link>
+            <Link to="/results" className="footer-link">Results</Link>
+            <Link to="/community" className="footer-link">Community</Link>
             <Link to="/about" className="footer-link">About</Link>
             <Link to="/methodology" className="footer-link">How we check our work</Link>
             <Link to="/articles" className="footer-link">Articles</Link>

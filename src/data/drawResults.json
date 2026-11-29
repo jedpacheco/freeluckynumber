@@ -1,0 +1,2582 @@
+{
+  "generatedBy": "scripts/fetch-results.mjs",
+  "powerball": {
+    "fetchedAt": "2026-11-29T01:48:52.384Z",
+    "since": "2026-05-29",
+    "draws": [
+      {
+        "drawDate": "2026-11-25",
+        "rawNumbers": "23 43 57 58 68 12",
+        "numbers": [
+          "23",
+          "43",
+          "57",
+          "58",
+          "68"
+        ],
+        "bonus": "12",
+        "multiplier": "3",
+        "extraRaw": "22 23 54 65 68 23",
+        "extraNumbers": [
+          "22",
+          "23",
+          "54",
+          "65",
+          "68"
+        ],
+        "extraBonus": "23"
+      },
+      {
+        "drawDate": "2026-11-23",
+        "rawNumbers": "07 09 27 40 58 19",
+        "numbers": [
+          "07",
+          "09",
+          "27",
+          "40",
+          "58"
+        ],
+        "bonus": "19",
+        "multiplier": "2",
+        "extraRaw": "35 36 40 48 51 03",
+        "extraNumbers": [
+          "35",
+          "36",
+          "40",
+          "48",
+          "51"
+        ],
+        "extraBonus": "03"
+      },
+      {
+        "drawDate": "2026-11-21",
+        "rawNumbers": "05 29 33 36 45 22",
+        "numbers": [
+          "05",
+          "29",
+          "33",
+          "36",
+          "45"
+        ],
+        "bonus": "22",
+        "multiplier": "2",
+        "extraRaw": "10 42 45 68 69 22",
+        "extraNumbers": [
+          "10",
+          "42",
+          "45",
+          "68",
+          "69"
+        ],
+        "extraBonus": "22"
+      },
+      {
+        "drawDate": "2026-11-18",
+        "rawNumbers": "18 31 43 51 62 12",
+        "numbers": [
+          "18",
+          "31",
+          "43",
+          "51",
+          "62"
+        ],
+        "bonus": "12",
+        "multiplier": "2",
+        "extraRaw": "04 06 08 48 55 19",
+        "extraNumbers": [
+          "04",
+          "06",
+          "08",
+          "48",
+          "55"
+        ],
+        "extraBonus": "19"
+      },
+      {
+        "drawDate": "2026-11-16",
+        "rawNumbers": "17 35 48 60 69 17",
+        "numbers": [
+          "17",
+          "35",
+          "48",
+          "60",
+          "69"
+        ],
+        "bonus": "17",
+        "multiplier": "2",
+        "extraRaw": "01 12 16 32 46 06",
+        "extraNumbers": [
+          "01",
+          "12",
+          "16",
+          "32",
+          "46"
+        ],
+        "extraBonus": "06"
+      },
+      {
+        "drawDate": "2026-11-14",
+        "rawNumbers": "09 44 49 51 68 04",
+        "numbers": [
+          "09",
+          "44",
+          "49",
+          "51",
+          "68"
+        ],
+        "bonus": "04",
+        "multiplier": "2",
+        "extraRaw": "15 25 30 32 67 01",
+        "extraNumbers": [
+          "15",
+          "25",
+          "30",
+          "32",
+          "67"
+        ],
+        "extraBonus": "01"
+      },
+      {
+        "drawDate": "2026-11-11",
+        "rawNumbers": "08 42 45 51 57 17",
+        "numbers": [
+          "08",
+          "42",
+          "45",
+          "51",
+          "57"
+        ],
+        "bonus": "17",
+        "multiplier": "3",
+        "extraRaw": "15 27 45 52 55 01",
+        "extraNumbers": [
+          "15",
+          "27",
+          "45",
+          "52",
+          "55"
+        ],
+        "extraBonus": "01"
+      },
+      {
+        "drawDate": "2026-11-09",
+        "rawNumbers": "13 34 41 45 48 25",
+        "numbers": [
+          "13",
+          "34",
+          "41",
+          "45",
+          "48"
+        ],
+        "bonus": "25",
+        "multiplier": "2",
+        "extraRaw": "07 12 47 56 68 11",
+        "extraNumbers": [
+          "07",
+          "12",
+          "47",
+          "56",
+          "68"
+        ],
+        "extraBonus": "11"
+      },
+      {
+        "drawDate": "2026-11-07",
+        "rawNumbers": "03 36 37 56 61 21",
+        "numbers": [
+          "03",
+          "36",
+          "37",
+          "56",
+          "61"
+        ],
+        "bonus": "21",
+        "multiplier": "2",
+        "extraRaw": "11 17 26 37 45 07",
+        "extraNumbers": [
+          "11",
+          "17",
+          "26",
+          "37",
+          "45"
+        ],
+        "extraBonus": "07"
+      },
+      {
+        "drawDate": "2026-11-04",
+        "rawNumbers": "15 34 41 53 56 21",
+        "numbers": [
+          "15",
+          "34",
+          "41",
+          "53",
+          "56"
+        ],
+        "bonus": "21",
+        "multiplier": "2",
+        "extraRaw": "03 06 23 58 65 15",
+        "extraNumbers": [
+          "03",
+          "06",
+          "23",
+          "58",
+          "65"
+        ],
+        "extraBonus": "15"
+      },
+      {
+        "drawDate": "2026-11-02",
+        "rawNumbers": "07 23 29 64 66 23",
+        "numbers": [
+          "07",
+          "23",
+          "29",
+          "64",
+          "66"
+        ],
+        "bonus": "23",
+        "multiplier": "4",
+        "extraRaw": "20 23 24 33 61 01",
+        "extraNumbers": [
+          "20",
+          "23",
+          "24",
+          "33",
+          "61"
+        ],
+        "extraBonus": "01"
+      },
+      {
+        "drawDate": "2026-10-31",
+        "rawNumbers": "02 04 18 50 56 20",
+        "numbers": [
+          "02",
+          "04",
+          "18",
+          "50",
+          "56"
+        ],
+        "bonus": "20",
+        "multiplier": "3",
+        "extraRaw": "16 52 55 58 67 24",
+        "extraNumbers": [
+          "16",
+          "52",
+          "55",
+          "58",
+          "67"
+        ],
+        "extraBonus": "24"
+      },
+      {
+        "drawDate": "2026-10-28",
+        "rawNumbers": "11 13 16 47 60 13",
+        "numbers": [
+          "11",
+          "13",
+          "16",
+          "47",
+          "60"
+        ],
+        "bonus": "13",
+        "multiplier": "2",
+        "extraRaw": "15 22 23 48 65 09",
+        "extraNumbers": [
+          "15",
+          "22",
+          "23",
+          "48",
+          "65"
+        ],
+        "extraBonus": "09"
+      },
+      {
+        "drawDate": "2026-10-26",
+        "rawNumbers": "18 26 49 50 54 01",
+        "numbers": [
+          "18",
+          "26",
+          "49",
+          "50",
+          "54"
+        ],
+        "bonus": "01",
+        "multiplier": "3",
+        "extraRaw": "05 11 14 24 59 08",
+        "extraNumbers": [
+          "05",
+          "11",
+          "14",
+          "24",
+          "59"
+        ],
+        "extraBonus": "08"
+      },
+      {
+        "drawDate": "2026-10-24",
+        "rawNumbers": "04 05 15 19 55 19",
+        "numbers": [
+          "04",
+          "05",
+          "15",
+          "19",
+          "55"
+        ],
+        "bonus": "19",
+        "multiplier": "2",
+        "extraRaw": "03 30 44 50 56 23",
+        "extraNumbers": [
+          "03",
+          "30",
+          "44",
+          "50",
+          "56"
+        ],
+        "extraBonus": "23"
+      },
+      {
+        "drawDate": "2026-10-21",
+        "rawNumbers": "01 21 44 50 57 05",
+        "numbers": [
+          "01",
+          "21",
+          "44",
+          "50",
+          "57"
+        ],
+        "bonus": "05",
+        "multiplier": "2",
+        "extraRaw": "07 23 31 45 59 08",
+        "extraNumbers": [
+          "07",
+          "23",
+          "31",
+          "45",
+          "59"
+        ],
+        "extraBonus": "08"
+      },
+      {
+        "drawDate": "2026-10-19",
+        "rawNumbers": "08 31 32 42 48 23",
+        "numbers": [
+          "08",
+          "31",
+          "32",
+          "42",
+          "48"
+        ],
+        "bonus": "23",
+        "multiplier": "4",
+        "extraRaw": "11 23 24 47 49 11",
+        "extraNumbers": [
+          "11",
+          "23",
+          "24",
+          "47",
+          "49"
+        ],
+        "extraBonus": "11"
+      },
+      {
+        "drawDate": "2026-10-17",
+        "rawNumbers": "12 13 24 32 35 11",
+        "numbers": [
+          "12",
+          "13",
+          "24",
+          "32",
+          "35"
+        ],
+        "bonus": "11",
+        "multiplier": "3",
+        "extraRaw": "13 14 30 52 60 15",
+        "extraNumbers": [
+          "13",
+          "14",
+          "30",
+          "52",
+          "60"
+        ],
+        "extraBonus": "15"
+      },
+      {
+        "drawDate": "2026-10-14",
+        "rawNumbers": "03 34 37 42 46 20",
+        "numbers": [
+          "03",
+          "34",
+          "37",
+          "42",
+          "46"
+        ],
+        "bonus": "20",
+        "multiplier": "3",
+        "extraRaw": "11 17 37 58 69 09",
+        "extraNumbers": [
+          "11",
+          "17",
+          "37",
+          "58",
+          "69"
+        ],
+        "extraBonus": "09"
+      },
+      {
+        "drawDate": "2026-10-12",
+        "rawNumbers": "22 28 38 51 69 09",
+        "numbers": [
+          "22",
+          "28",
+          "38",
+          "51",
+          "69"
+        ],
+        "bonus": "09",
+        "multiplier": "3",
+        "extraRaw": "23 25 51 53 54 16",
+        "extraNumbers": [
+          "23",
+          "25",
+          "51",
+          "53",
+          "54"
+        ],
+        "extraBonus": "16"
+      },
+      {
+        "drawDate": "2026-10-10",
+        "rawNumbers": "01 04 19 33 51 15",
+        "numbers": [
+          "01",
+          "04",
+          "19",
+          "33",
+          "51"
+        ],
+        "bonus": "15",
+        "multiplier": "2",
+        "extraRaw": "01 29 34 39 62 14",
+        "extraNumbers": [
+          "01",
+          "29",
+          "34",
+          "39",
+          "62"
+        ],
+        "extraBonus": "14"
+      },
+      {
+        "drawDate": "2026-10-07",
+        "rawNumbers": "11 13 14 21 65 19",
+        "numbers": [
+          "11",
+          "13",
+          "14",
+          "21",
+          "65"
+        ],
+        "bonus": "19",
+        "multiplier": "2",
+        "extraRaw": "17 18 23 66 69 01",
+        "extraNumbers": [
+          "17",
+          "18",
+          "23",
+          "66",
+          "69"
+        ],
+        "extraBonus": "01"
+      },
+      {
+        "drawDate": "2026-10-05",
+        "rawNumbers": "16 23 32 36 54 09",
+        "numbers": [
+          "16",
+          "23",
+          "32",
+          "36",
+          "54"
+        ],
+        "bonus": "09",
+        "multiplier": "2",
+        "extraRaw": "07 22 29 35 51 20",
+        "extraNumbers": [
+          "07",
+          "22",
+          "29",
+          "35",
+          "51"
+        ],
+        "extraBonus": "20"
+      },
+      {
+        "drawDate": "2026-10-03",
+        "rawNumbers": "04 42 44 55 59 14",
+        "numbers": [
+          "04",
+          "42",
+          "44",
+          "55",
+          "59"
+        ],
+        "bonus": "14",
+        "multiplier": "2",
+        "extraRaw": "01 07 26 37 52 01",
+        "extraNumbers": [
+          "01",
+          "07",
+          "26",
+          "37",
+          "52"
+        ],
+        "extraBonus": "01"
+      },
+      {
+        "drawDate": "2026-09-30",
+        "rawNumbers": "04 06 23 33 44 13",
+        "numbers": [
+          "04",
+          "06",
+          "23",
+          "33",
+          "44"
+        ],
+        "bonus": "13",
+        "multiplier": "4",
+        "extraRaw": "10 16 27 42 57 14",
+        "extraNumbers": [
+          "10",
+          "16",
+          "27",
+          "42",
+          "57"
+        ],
+        "extraBonus": "14"
+      },
+      {
+        "drawDate": "2026-09-28",
+        "rawNumbers": "17 21 29 42 49 07",
+        "numbers": [
+          "17",
+          "21",
+          "29",
+          "42",
+          "49"
+        ],
+        "bonus": "07",
+        "multiplier": "3",
+        "extraRaw": "11 20 26 43 46 18",
+        "extraNumbers": [
+          "11",
+          "20",
+          "26",
+          "43",
+          "46"
+        ],
+        "extraBonus": "18"
+      },
+      {
+        "drawDate": "2026-09-26",
+        "rawNumbers": "14 40 52 55 57 24",
+        "numbers": [
+          "14",
+          "40",
+          "52",
+          "55",
+          "57"
+        ],
+        "bonus": "24",
+        "multiplier": "3",
+        "extraRaw": "09 23 31 59 69 12",
+        "extraNumbers": [
+          "09",
+          "23",
+          "31",
+          "59",
+          "69"
+        ],
+        "extraBonus": "12"
+      },
+      {
+        "drawDate": "2026-09-23",
+        "rawNumbers": "05 15 26 29 30 14",
+        "numbers": [
+          "05",
+          "15",
+          "26",
+          "29",
+          "30"
+        ],
+        "bonus": "14",
+        "multiplier": "5",
+        "extraRaw": "10 17 19 21 40 06",
+        "extraNumbers": [
+          "10",
+          "17",
+          "19",
+          "21",
+          "40"
+        ],
+        "extraBonus": "06"
+      },
+      {
+        "drawDate": "2026-09-21",
+        "rawNumbers": "02 07 09 17 58 20",
+        "numbers": [
+          "02",
+          "07",
+          "09",
+          "17",
+          "58"
+        ],
+        "bonus": "20",
+        "multiplier": "2",
+        "extraRaw": "03 09 16 26 32 02",
+        "extraNumbers": [
+          "03",
+          "09",
+          "16",
+          "26",
+          "32"
+        ],
+        "extraBonus": "02"
+      },
+      {
+        "drawDate": "2026-09-19",
+        "rawNumbers": "18 30 41 45 68 10",
+        "numbers": [
+          "18",
+          "30",
+          "41",
+          "45",
+          "68"
+        ],
+        "bonus": "10",
+        "multiplier": "2",
+        "extraRaw": "13 30 33 49 53 07",
+        "extraNumbers": [
+          "13",
+          "30",
+          "33",
+          "49",
+          "53"
+        ],
+        "extraBonus": "07"
+      },
+      {
+        "drawDate": "2026-09-16",
+        "rawNumbers": "02 21 24 25 64 07",
+        "numbers": [
+          "02",
+          "21",
+          "24",
+          "25",
+          "64"
+        ],
+        "bonus": "07",
+        "multiplier": "2",
+        "extraRaw": "16 30 44 64 67 03",
+        "extraNumbers": [
+          "16",
+          "30",
+          "44",
+          "64",
+          "67"
+        ],
+        "extraBonus": "03"
+      },
+      {
+        "drawDate": "2026-09-14",
+        "rawNumbers": "19 20 57 61 67 22",
+        "numbers": [
+          "19",
+          "20",
+          "57",
+          "61",
+          "67"
+        ],
+        "bonus": "22",
+        "multiplier": "2",
+        "extraRaw": "12 23 48 61 67 08",
+        "extraNumbers": [
+          "12",
+          "23",
+          "48",
+          "61",
+          "67"
+        ],
+        "extraBonus": "08"
+      },
+      {
+        "drawDate": "2026-09-12",
+        "rawNumbers": "14 16 23 58 69 03",
+        "numbers": [
+          "14",
+          "16",
+          "23",
+          "58",
+          "69"
+        ],
+        "bonus": "03",
+        "multiplier": "2",
+        "extraRaw": "21 24 32 48 51 12",
+        "extraNumbers": [
+          "21",
+          "24",
+          "32",
+          "48",
+          "51"
+        ],
+        "extraBonus": "12"
+      },
+      {
+        "drawDate": "2026-09-09",
+        "rawNumbers": "09 40 42 55 65 23",
+        "numbers": [
+          "09",
+          "40",
+          "42",
+          "55",
+          "65"
+        ],
+        "bonus": "23",
+        "multiplier": "2",
+        "extraRaw": "32 33 58 62 69 18",
+        "extraNumbers": [
+          "32",
+          "33",
+          "58",
+          "62",
+          "69"
+        ],
+        "extraBonus": "18"
+      },
+      {
+        "drawDate": "2026-09-07",
+        "rawNumbers": "15 19 28 39 56 03",
+        "numbers": [
+          "15",
+          "19",
+          "28",
+          "39",
+          "56"
+        ],
+        "bonus": "03",
+        "multiplier": "3",
+        "extraRaw": "20 26 49 56 65 05",
+        "extraNumbers": [
+          "20",
+          "26",
+          "49",
+          "56",
+          "65"
+        ],
+        "extraBonus": "05"
+      },
+      {
+        "drawDate": "2026-09-05",
+        "rawNumbers": "15 40 47 53 59 09",
+        "numbers": [
+          "15",
+          "40",
+          "47",
+          "53",
+          "59"
+        ],
+        "bonus": "09",
+        "multiplier": "2",
+        "extraRaw": "21 24 30 47 60 05",
+        "extraNumbers": [
+          "21",
+          "24",
+          "30",
+          "47",
+          "60"
+        ],
+        "extraBonus": "05"
+      },
+      {
+        "drawDate": "2026-09-02",
+        "rawNumbers": "03 10 29 58 64 14",
+        "numbers": [
+          "03",
+          "10",
+          "29",
+          "58",
+          "64"
+        ],
+        "bonus": "14",
+        "multiplier": "2",
+        "extraRaw": "05 06 15 26 33 20",
+        "extraNumbers": [
+          "05",
+          "06",
+          "15",
+          "26",
+          "33"
+        ],
+        "extraBonus": "20"
+      },
+      {
+        "drawDate": "2026-08-31",
+        "rawNumbers": "11 17 25 37 49 10",
+        "numbers": [
+          "11",
+          "17",
+          "25",
+          "37",
+          "49"
+        ],
+        "bonus": "10",
+        "multiplier": "2",
+        "extraRaw": "04 26 28 44 67 20",
+        "extraNumbers": [
+          "04",
+          "26",
+          "28",
+          "44",
+          "67"
+        ],
+        "extraBonus": "20"
+      },
+      {
+        "drawDate": "2026-08-29",
+        "rawNumbers": "18 56 62 65 67 18",
+        "numbers": [
+          "18",
+          "56",
+          "62",
+          "65",
+          "67"
+        ],
+        "bonus": "18",
+        "multiplier": "2",
+        "extraRaw": "16 27 57 58 59 07",
+        "extraNumbers": [
+          "16",
+          "27",
+          "57",
+          "58",
+          "59"
+        ],
+        "extraBonus": "07"
+      },
+      {
+        "drawDate": "2026-08-26",
+        "rawNumbers": "12 32 45 50 58 02",
+        "numbers": [
+          "12",
+          "32",
+          "45",
+          "50",
+          "58"
+        ],
+        "bonus": "02",
+        "multiplier": "2",
+        "extraRaw": "06 11 15 32 58 18",
+        "extraNumbers": [
+          "06",
+          "11",
+          "15",
+          "32",
+          "58"
+        ],
+        "extraBonus": "18"
+      },
+      {
+        "drawDate": "2026-08-24",
+        "rawNumbers": "03 16 33 38 68 02",
+        "numbers": [
+          "03",
+          "16",
+          "33",
+          "38",
+          "68"
+        ],
+        "bonus": "02",
+        "multiplier": "2",
+        "extraRaw": "05 06 34 38 39 07",
+        "extraNumbers": [
+          "05",
+          "06",
+          "34",
+          "38",
+          "39"
+        ],
+        "extraBonus": "07"
+      },
+      {
+        "drawDate": "2026-08-22",
+        "rawNumbers": "13 31 54 57 65 23",
+        "numbers": [
+          "13",
+          "31",
+          "54",
+          "57",
+          "65"
+        ],
+        "bonus": "23",
+        "multiplier": "3",
+        "extraRaw": "04 18 29 47 53 16",
+        "extraNumbers": [
+          "04",
+          "18",
+          "29",
+          "47",
+          "53"
+        ],
+        "extraBonus": "16"
+      },
+      {
+        "drawDate": "2026-08-19",
+        "rawNumbers": "10 21 58 61 64 17",
+        "numbers": [
+          "10",
+          "21",
+          "58",
+          "61",
+          "64"
+        ],
+        "bonus": "17",
+        "multiplier": "2",
+        "extraRaw": "05 18 38 56 67 07",
+        "extraNumbers": [
+          "05",
+          "18",
+          "38",
+          "56",
+          "67"
+        ],
+        "extraBonus": "07"
+      },
+      {
+        "drawDate": "2026-08-17",
+        "rawNumbers": "08 15 25 49 65 22",
+        "numbers": [
+          "08",
+          "15",
+          "25",
+          "49",
+          "65"
+        ],
+        "bonus": "22",
+        "multiplier": "4",
+        "extraRaw": "13 34 39 45 56 02",
+        "extraNumbers": [
+          "13",
+          "34",
+          "39",
+          "45",
+          "56"
+        ],
+        "extraBonus": "02"
+      },
+      {
+        "drawDate": "2026-08-15",
+        "rawNumbers": "05 08 27 29 63 13",
+        "numbers": [
+          "05",
+          "08",
+          "27",
+          "29",
+          "63"
+        ],
+        "bonus": "13",
+        "multiplier": "2",
+        "extraRaw": "19 21 45 46 65 20",
+        "extraNumbers": [
+          "19",
+          "21",
+          "45",
+          "46",
+          "65"
+        ],
+        "extraBonus": "20"
+      },
+      {
+        "drawDate": "2026-08-12",
+        "rawNumbers": "04 26 66 67 69 09",
+        "numbers": [
+          "04",
+          "26",
+          "66",
+          "67",
+          "69"
+        ],
+        "bonus": "09",
+        "multiplier": "2",
+        "extraRaw": "03 04 19 21 58 08",
+        "extraNumbers": [
+          "03",
+          "04",
+          "19",
+          "21",
+          "58"
+        ],
+        "extraBonus": "08"
+      },
+      {
+        "drawDate": "2026-08-10",
+        "rawNumbers": "06 37 54 55 64 10",
+        "numbers": [
+          "06",
+          "37",
+          "54",
+          "55",
+          "64"
+        ],
+        "bonus": "10",
+        "multiplier": "3",
+        "extraRaw": "04 23 31 32 57 23",
+        "extraNumbers": [
+          "04",
+          "23",
+          "31",
+          "32",
+          "57"
+        ],
+        "extraBonus": "23"
+      },
+      {
+        "drawDate": "2026-08-08",
+        "rawNumbers": "05 09 35 54 63 07",
+        "numbers": [
+          "05",
+          "09",
+          "35",
+          "54",
+          "63"
+        ],
+        "bonus": "07",
+        "multiplier": "3",
+        "extraRaw": "14 29 46 55 59 16",
+        "extraNumbers": [
+          "14",
+          "29",
+          "46",
+          "55",
+          "59"
+        ],
+        "extraBonus": "16"
+      },
+      {
+        "drawDate": "2026-08-05",
+        "rawNumbers": "14 20 59 60 61 25",
+        "numbers": [
+          "14",
+          "20",
+          "59",
+          "60",
+          "61"
+        ],
+        "bonus": "25",
+        "multiplier": "2",
+        "extraRaw": "06 33 54 63 66 18",
+        "extraNumbers": [
+          "06",
+          "33",
+          "54",
+          "63",
+          "66"
+        ],
+        "extraBonus": "18"
+      },
+      {
+        "drawDate": "2026-08-03",
+        "rawNumbers": "08 30 41 48 54 04",
+        "numbers": [
+          "08",
+          "30",
+          "41",
+          "48",
+          "54"
+        ],
+        "bonus": "04",
+        "multiplier": "2",
+        "extraRaw": "11 15 21 28 33 06",
+        "extraNumbers": [
+          "11",
+          "15",
+          "21",
+          "28",
+          "33"
+        ],
+        "extraBonus": "06"
+      },
+      {
+        "drawDate": "2026-08-01",
+        "rawNumbers": "06 17 27 48 50 05",
+        "numbers": [
+          "06",
+          "17",
+          "27",
+          "48",
+          "50"
+        ],
+        "bonus": "05",
+        "multiplier": "3",
+        "extraRaw": "10 32 33 54 64 01",
+        "extraNumbers": [
+          "10",
+          "32",
+          "33",
+          "54",
+          "64"
+        ],
+        "extraBonus": "01"
+      },
+      {
+        "drawDate": "2026-07-29",
+        "rawNumbers": "30 36 40 42 57 02",
+        "numbers": [
+          "30",
+          "36",
+          "40",
+          "42",
+          "57"
+        ],
+        "bonus": "02",
+        "multiplier": "2",
+        "extraRaw": "24 37 40 51 55 05",
+        "extraNumbers": [
+          "24",
+          "37",
+          "40",
+          "51",
+          "55"
+        ],
+        "extraBonus": "05"
+      },
+      {
+        "drawDate": "2026-07-27",
+        "rawNumbers": "06 26 46 58 65 25",
+        "numbers": [
+          "06",
+          "26",
+          "46",
+          "58",
+          "65"
+        ],
+        "bonus": "25",
+        "multiplier": "2",
+        "extraRaw": "17 25 59 61 69 14",
+        "extraNumbers": [
+          "17",
+          "25",
+          "59",
+          "61",
+          "69"
+        ],
+        "extraBonus": "14"
+      },
+      {
+        "drawDate": "2026-07-25",
+        "rawNumbers": "03 04 24 36 47 17",
+        "numbers": [
+          "03",
+          "04",
+          "24",
+          "36",
+          "47"
+        ],
+        "bonus": "17",
+        "multiplier": "4",
+        "extraRaw": "20 21 26 28 32 10",
+        "extraNumbers": [
+          "20",
+          "21",
+          "26",
+          "28",
+          "32"
+        ],
+        "extraBonus": "10"
+      },
+      {
+        "drawDate": "2026-07-22",
+        "rawNumbers": "04 05 22 50 58 01",
+        "numbers": [
+          "04",
+          "05",
+          "22",
+          "50",
+          "58"
+        ],
+        "bonus": "01",
+        "multiplier": "3",
+        "extraRaw": "09 51 54 60 61 15",
+        "extraNumbers": [
+          "09",
+          "51",
+          "54",
+          "60",
+          "61"
+        ],
+        "extraBonus": "15"
+      },
+      {
+        "drawDate": "2026-07-20",
+        "rawNumbers": "02 09 44 53 59 08",
+        "numbers": [
+          "02",
+          "09",
+          "44",
+          "53",
+          "59"
+        ],
+        "bonus": "08",
+        "multiplier": "2",
+        "extraRaw": "15 21 39 54 67 07",
+        "extraNumbers": [
+          "15",
+          "21",
+          "39",
+          "54",
+          "67"
+        ],
+        "extraBonus": "07"
+      },
+      {
+        "drawDate": "2026-07-18",
+        "rawNumbers": "09 14 44 50 56 03",
+        "numbers": [
+          "09",
+          "14",
+          "44",
+          "50",
+          "56"
+        ],
+        "bonus": "03",
+        "multiplier": "4",
+        "extraRaw": "05 11 25 26 64 11",
+        "extraNumbers": [
+          "05",
+          "11",
+          "25",
+          "26",
+          "64"
+        ],
+        "extraBonus": "11"
+      },
+      {
+        "drawDate": "2026-07-15",
+        "rawNumbers": "02 07 18 29 38 16",
+        "numbers": [
+          "02",
+          "07",
+          "18",
+          "29",
+          "38"
+        ],
+        "bonus": "16",
+        "multiplier": "2",
+        "extraRaw": "14 15 23 33 42 16",
+        "extraNumbers": [
+          "14",
+          "15",
+          "23",
+          "33",
+          "42"
+        ],
+        "extraBonus": "16"
+      },
+      {
+        "drawDate": "2026-07-13",
+        "rawNumbers": "05 25 36 40 48 03",
+        "numbers": [
+          "05",
+          "25",
+          "36",
+          "40",
+          "48"
+        ],
+        "bonus": "03",
+        "multiplier": "2",
+        "extraRaw": "01 17 31 39 43 22",
+        "extraNumbers": [
+          "01",
+          "17",
+          "31",
+          "39",
+          "43"
+        ],
+        "extraBonus": "22"
+      },
+      {
+        "drawDate": "2026-07-11",
+        "rawNumbers": "08 10 14 45 59 05",
+        "numbers": [
+          "08",
+          "10",
+          "14",
+          "45",
+          "59"
+        ],
+        "bonus": "05",
+        "multiplier": "2",
+        "extraRaw": "05 07 17 26 28 05",
+        "extraNumbers": [
+          "05",
+          "07",
+          "17",
+          "26",
+          "28"
+        ],
+        "extraBonus": "05"
+      },
+      {
+        "drawDate": "2026-07-08",
+        "rawNumbers": "12 29 37 43 55 18",
+        "numbers": [
+          "12",
+          "29",
+          "37",
+          "43",
+          "55"
+        ],
+        "bonus": "18",
+        "multiplier": "4",
+        "extraRaw": "06 27 33 44 69 23",
+        "extraNumbers": [
+          "06",
+          "27",
+          "33",
+          "44",
+          "69"
+        ],
+        "extraBonus": "23"
+      },
+      {
+        "drawDate": "2026-07-06",
+        "rawNumbers": "17 44 63 66 67 04",
+        "numbers": [
+          "17",
+          "44",
+          "63",
+          "66",
+          "67"
+        ],
+        "bonus": "04",
+        "multiplier": "2",
+        "extraRaw": "22 25 27 47 50 21",
+        "extraNumbers": [
+          "22",
+          "25",
+          "27",
+          "47",
+          "50"
+        ],
+        "extraBonus": "21"
+      },
+      {
+        "drawDate": "2026-07-04",
+        "rawNumbers": "17 38 46 50 69 20",
+        "numbers": [
+          "17",
+          "38",
+          "46",
+          "50",
+          "69"
+        ],
+        "bonus": "20",
+        "multiplier": "2",
+        "extraRaw": "04 19 24 25 41 09",
+        "extraNumbers": [
+          "04",
+          "19",
+          "24",
+          "25",
+          "41"
+        ],
+        "extraBonus": "09"
+      },
+      {
+        "drawDate": "2026-07-01",
+        "rawNumbers": "02 06 26 39 68 06",
+        "numbers": [
+          "02",
+          "06",
+          "26",
+          "39",
+          "68"
+        ],
+        "bonus": "06",
+        "multiplier": "2",
+        "extraRaw": "10 20 30 60 64 07",
+        "extraNumbers": [
+          "10",
+          "20",
+          "30",
+          "60",
+          "64"
+        ],
+        "extraBonus": "07"
+      },
+      {
+        "drawDate": "2026-06-29",
+        "rawNumbers": "10 14 41 53 59 03",
+        "numbers": [
+          "10",
+          "14",
+          "41",
+          "53",
+          "59"
+        ],
+        "bonus": "03",
+        "multiplier": "2",
+        "extraRaw": "02 09 24 25 39 14",
+        "extraNumbers": [
+          "02",
+          "09",
+          "24",
+          "25",
+          "39"
+        ],
+        "extraBonus": "14"
+      },
+      {
+        "drawDate": "2026-06-27",
+        "rawNumbers": "03 16 28 30 59 11",
+        "numbers": [
+          "03",
+          "16",
+          "28",
+          "30",
+          "59"
+        ],
+        "bonus": "11",
+        "multiplier": "2",
+        "extraRaw": "02 26 34 43 45 15",
+        "extraNumbers": [
+          "02",
+          "26",
+          "34",
+          "43",
+          "45"
+        ],
+        "extraBonus": "15"
+      },
+      {
+        "drawDate": "2026-06-24",
+        "rawNumbers": "13 14 16 21 38 14",
+        "numbers": [
+          "13",
+          "14",
+          "16",
+          "21",
+          "38"
+        ],
+        "bonus": "14",
+        "multiplier": "2",
+        "extraRaw": "03 11 20 31 65 05",
+        "extraNumbers": [
+          "03",
+          "11",
+          "20",
+          "31",
+          "65"
+        ],
+        "extraBonus": "05"
+      },
+      {
+        "drawDate": "2026-06-22",
+        "rawNumbers": "17 19 21 45 48 13",
+        "numbers": [
+          "17",
+          "19",
+          "21",
+          "45",
+          "48"
+        ],
+        "bonus": "13",
+        "multiplier": "2",
+        "extraRaw": "18 41 43 64 65 25",
+        "extraNumbers": [
+          "18",
+          "41",
+          "43",
+          "64",
+          "65"
+        ],
+        "extraBonus": "25"
+      },
+      {
+        "drawDate": "2026-06-20",
+        "rawNumbers": "16 20 44 48 50 15",
+        "numbers": [
+          "16",
+          "20",
+          "44",
+          "48",
+          "50"
+        ],
+        "bonus": "15",
+        "multiplier": "2",
+        "extraRaw": "11 12 25 42 57 20",
+        "extraNumbers": [
+          "11",
+          "12",
+          "25",
+          "42",
+          "57"
+        ],
+        "extraBonus": "20"
+      },
+      {
+        "drawDate": "2026-06-17",
+        "rawNumbers": "03 26 49 53 61 12",
+        "numbers": [
+          "03",
+          "26",
+          "49",
+          "53",
+          "61"
+        ],
+        "bonus": "12",
+        "multiplier": "2",
+        "extraRaw": "10 17 44 63 67 24",
+        "extraNumbers": [
+          "10",
+          "17",
+          "44",
+          "63",
+          "67"
+        ],
+        "extraBonus": "24"
+      },
+      {
+        "drawDate": "2026-06-15",
+        "rawNumbers": "25 55 57 60 62 23",
+        "numbers": [
+          "25",
+          "55",
+          "57",
+          "60",
+          "62"
+        ],
+        "bonus": "23",
+        "multiplier": "2",
+        "extraRaw": "22 23 28 32 68 21",
+        "extraNumbers": [
+          "22",
+          "23",
+          "28",
+          "32",
+          "68"
+        ],
+        "extraBonus": "21"
+      },
+      {
+        "drawDate": "2026-06-13",
+        "rawNumbers": "03 13 44 50 53 02",
+        "numbers": [
+          "03",
+          "13",
+          "44",
+          "50",
+          "53"
+        ],
+        "bonus": "02",
+        "multiplier": "4",
+        "extraRaw": "24 55 56 57 67 15",
+        "extraNumbers": [
+          "24",
+          "55",
+          "56",
+          "57",
+          "67"
+        ],
+        "extraBonus": "15"
+      },
+      {
+        "drawDate": "2026-06-10",
+        "rawNumbers": "12 31 38 60 66 14",
+        "numbers": [
+          "12",
+          "31",
+          "38",
+          "60",
+          "66"
+        ],
+        "bonus": "14",
+        "multiplier": "2",
+        "extraRaw": "08 35 41 42 67 11",
+        "extraNumbers": [
+          "08",
+          "35",
+          "41",
+          "42",
+          "67"
+        ],
+        "extraBonus": "11"
+      },
+      {
+        "drawDate": "2026-06-08",
+        "rawNumbers": "03 24 34 43 49 20",
+        "numbers": [
+          "03",
+          "24",
+          "34",
+          "43",
+          "49"
+        ],
+        "bonus": "20",
+        "multiplier": "3",
+        "extraRaw": "01 16 20 21 49 10",
+        "extraNumbers": [
+          "01",
+          "16",
+          "20",
+          "21",
+          "49"
+        ],
+        "extraBonus": "10"
+      },
+      {
+        "drawDate": "2026-06-06",
+        "rawNumbers": "16 32 55 59 64 03",
+        "numbers": [
+          "16",
+          "32",
+          "55",
+          "59",
+          "64"
+        ],
+        "bonus": "03",
+        "multiplier": "3",
+        "extraRaw": "03 18 26 52 54 08",
+        "extraNumbers": [
+          "03",
+          "18",
+          "26",
+          "52",
+          "54"
+        ],
+        "extraBonus": "08"
+      },
+      {
+        "drawDate": "2026-06-03",
+        "rawNumbers": "14 16 38 55 64 12",
+        "numbers": [
+          "14",
+          "16",
+          "38",
+          "55",
+          "64"
+        ],
+        "bonus": "12",
+        "multiplier": "3",
+        "extraRaw": "26 28 31 56 64 13",
+        "extraNumbers": [
+          "26",
+          "28",
+          "31",
+          "56",
+          "64"
+        ],
+        "extraBonus": "13"
+      },
+      {
+        "drawDate": "2026-06-01",
+        "rawNumbers": "02 42 47 57 58 14",
+        "numbers": [
+          "02",
+          "42",
+          "47",
+          "57",
+          "58"
+        ],
+        "bonus": "14",
+        "multiplier": "3",
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-05-30",
+        "rawNumbers": "01 27 35 44 52 12",
+        "numbers": [
+          "01",
+          "27",
+          "35",
+          "44",
+          "52"
+        ],
+        "bonus": "12",
+        "multiplier": "2",
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      }
+    ]
+  },
+  "megaMillions": {
+    "fetchedAt": "2026-11-29T01:48:52.384Z",
+    "since": "2026-05-29",
+    "draws": [
+      {
+        "drawDate": "2026-11-27",
+        "rawNumbers": "08 16 18 33 48",
+        "numbers": [
+          "08",
+          "16",
+          "18",
+          "33",
+          "48"
+        ],
+        "bonus": "19",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-11-24",
+        "rawNumbers": "38 42 44 45 62",
+        "numbers": [
+          "38",
+          "42",
+          "44",
+          "45",
+          "62"
+        ],
+        "bonus": "16",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-11-20",
+        "rawNumbers": "32 35 48 58 61",
+        "numbers": [
+          "32",
+          "35",
+          "48",
+          "58",
+          "61"
+        ],
+        "bonus": "21",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-11-17",
+        "rawNumbers": "03 10 19 28 33",
+        "numbers": [
+          "03",
+          "10",
+          "19",
+          "28",
+          "33"
+        ],
+        "bonus": "21",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-11-13",
+        "rawNumbers": "10 22 33 49 57",
+        "numbers": [
+          "10",
+          "22",
+          "33",
+          "49",
+          "57"
+        ],
+        "bonus": "18",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-11-10",
+        "rawNumbers": "02 18 25 30 65",
+        "numbers": [
+          "02",
+          "18",
+          "25",
+          "30",
+          "65"
+        ],
+        "bonus": "22",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-11-06",
+        "rawNumbers": "27 34 44 53 64",
+        "numbers": [
+          "27",
+          "34",
+          "44",
+          "53",
+          "64"
+        ],
+        "bonus": "01",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-11-03",
+        "rawNumbers": "04 24 31 62 70",
+        "numbers": [
+          "04",
+          "24",
+          "31",
+          "62",
+          "70"
+        ],
+        "bonus": "03",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-10-30",
+        "rawNumbers": "05 10 38 49 68",
+        "numbers": [
+          "05",
+          "10",
+          "38",
+          "49",
+          "68"
+        ],
+        "bonus": "17",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-10-27",
+        "rawNumbers": "14 19 21 45 67",
+        "numbers": [
+          "14",
+          "19",
+          "21",
+          "45",
+          "67"
+        ],
+        "bonus": "03",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-10-23",
+        "rawNumbers": "03 07 46 49 51",
+        "numbers": [
+          "03",
+          "07",
+          "46",
+          "49",
+          "51"
+        ],
+        "bonus": "05",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-10-20",
+        "rawNumbers": "13 28 33 35 48",
+        "numbers": [
+          "13",
+          "28",
+          "33",
+          "35",
+          "48"
+        ],
+        "bonus": "03",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-10-16",
+        "rawNumbers": "02 15 31 41 68",
+        "numbers": [
+          "02",
+          "15",
+          "31",
+          "41",
+          "68"
+        ],
+        "bonus": "11",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-10-13",
+        "rawNumbers": "11 12 15 40 66",
+        "numbers": [
+          "11",
+          "12",
+          "15",
+          "40",
+          "66"
+        ],
+        "bonus": "17",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-10-09",
+        "rawNumbers": "02 07 16 63 70",
+        "numbers": [
+          "02",
+          "07",
+          "16",
+          "63",
+          "70"
+        ],
+        "bonus": "08",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-10-06",
+        "rawNumbers": "26 32 42 51 54",
+        "numbers": [
+          "26",
+          "32",
+          "42",
+          "51",
+          "54"
+        ],
+        "bonus": "22",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-10-02",
+        "rawNumbers": "06 37 40 41 55",
+        "numbers": [
+          "06",
+          "37",
+          "40",
+          "41",
+          "55"
+        ],
+        "bonus": "10",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-09-29",
+        "rawNumbers": "10 15 16 27 64",
+        "numbers": [
+          "10",
+          "15",
+          "16",
+          "27",
+          "64"
+        ],
+        "bonus": "23",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-09-25",
+        "rawNumbers": "25 57 58 67 68",
+        "numbers": [
+          "25",
+          "57",
+          "58",
+          "67",
+          "68"
+        ],
+        "bonus": "16",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-09-22",
+        "rawNumbers": "07 13 26 37 68",
+        "numbers": [
+          "07",
+          "13",
+          "26",
+          "37",
+          "68"
+        ],
+        "bonus": "08",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-09-18",
+        "rawNumbers": "04 09 24 56 68",
+        "numbers": [
+          "04",
+          "09",
+          "24",
+          "56",
+          "68"
+        ],
+        "bonus": "01",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-09-15",
+        "rawNumbers": "27 36 43 57 58",
+        "numbers": [
+          "27",
+          "36",
+          "43",
+          "57",
+          "58"
+        ],
+        "bonus": "16",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-09-11",
+        "rawNumbers": "03 30 33 53 62",
+        "numbers": [
+          "03",
+          "30",
+          "33",
+          "53",
+          "62"
+        ],
+        "bonus": "22",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-09-08",
+        "rawNumbers": "17 30 43 58 66",
+        "numbers": [
+          "17",
+          "30",
+          "43",
+          "58",
+          "66"
+        ],
+        "bonus": "20",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-09-04",
+        "rawNumbers": "06 26 34 59 61",
+        "numbers": [
+          "06",
+          "26",
+          "34",
+          "59",
+          "61"
+        ],
+        "bonus": "24",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-09-01",
+        "rawNumbers": "01 22 51 61 63",
+        "numbers": [
+          "01",
+          "22",
+          "51",
+          "61",
+          "63"
+        ],
+        "bonus": "17",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-08-28",
+        "rawNumbers": "08 17 29 42 55",
+        "numbers": [
+          "08",
+          "17",
+          "29",
+          "42",
+          "55"
+        ],
+        "bonus": "02",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-08-25",
+        "rawNumbers": "07 10 47 48 50",
+        "numbers": [
+          "07",
+          "10",
+          "47",
+          "48",
+          "50"
+        ],
+        "bonus": "14",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-08-21",
+        "rawNumbers": "01 25 34 48 57",
+        "numbers": [
+          "01",
+          "25",
+          "34",
+          "48",
+          "57"
+        ],
+        "bonus": "24",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-08-18",
+        "rawNumbers": "05 19 30 38 59",
+        "numbers": [
+          "05",
+          "19",
+          "30",
+          "38",
+          "59"
+        ],
+        "bonus": "12",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-08-14",
+        "rawNumbers": "03 23 27 46 60",
+        "numbers": [
+          "03",
+          "23",
+          "27",
+          "46",
+          "60"
+        ],
+        "bonus": "11",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-08-11",
+        "rawNumbers": "01 20 30 46 68",
+        "numbers": [
+          "01",
+          "20",
+          "30",
+          "46",
+          "68"
+        ],
+        "bonus": "17",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-08-07",
+        "rawNumbers": "17 20 32 54 57",
+        "numbers": [
+          "17",
+          "20",
+          "32",
+          "54",
+          "57"
+        ],
+        "bonus": "23",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-08-04",
+        "rawNumbers": "14 21 51 55 65",
+        "numbers": [
+          "14",
+          "21",
+          "51",
+          "55",
+          "65"
+        ],
+        "bonus": "21",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-07-31",
+        "rawNumbers": "04 18 26 43 51",
+        "numbers": [
+          "04",
+          "18",
+          "26",
+          "43",
+          "51"
+        ],
+        "bonus": "04",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-07-28",
+        "rawNumbers": "34 48 49 59 70",
+        "numbers": [
+          "34",
+          "48",
+          "49",
+          "59",
+          "70"
+        ],
+        "bonus": "12",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-07-24",
+        "rawNumbers": "02 05 42 44 60",
+        "numbers": [
+          "02",
+          "05",
+          "42",
+          "44",
+          "60"
+        ],
+        "bonus": "01",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-07-21",
+        "rawNumbers": "25 37 59 68 70",
+        "numbers": [
+          "25",
+          "37",
+          "59",
+          "68",
+          "70"
+        ],
+        "bonus": "10",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-07-17",
+        "rawNumbers": "22 34 45 48 55",
+        "numbers": [
+          "22",
+          "34",
+          "45",
+          "48",
+          "55"
+        ],
+        "bonus": "14",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-07-14",
+        "rawNumbers": "02 04 10 48 56",
+        "numbers": [
+          "02",
+          "04",
+          "10",
+          "48",
+          "56"
+        ],
+        "bonus": "22",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-07-10",
+        "rawNumbers": "02 39 44 46 56",
+        "numbers": [
+          "02",
+          "39",
+          "44",
+          "46",
+          "56"
+        ],
+        "bonus": "23",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-07-07",
+        "rawNumbers": "02 31 35 36 63",
+        "numbers": [
+          "02",
+          "31",
+          "35",
+          "36",
+          "63"
+        ],
+        "bonus": "12",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-07-03",
+        "rawNumbers": "05 09 29 47 57",
+        "numbers": [
+          "05",
+          "09",
+          "29",
+          "47",
+          "57"
+        ],
+        "bonus": "16",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-06-30",
+        "rawNumbers": "26 41 50 53 62",
+        "numbers": [
+          "26",
+          "41",
+          "50",
+          "53",
+          "62"
+        ],
+        "bonus": "12",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-06-26",
+        "rawNumbers": "05 13 30 33 52",
+        "numbers": [
+          "05",
+          "13",
+          "30",
+          "33",
+          "52"
+        ],
+        "bonus": "06",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-06-23",
+        "rawNumbers": "48 51 60 63 66",
+        "numbers": [
+          "48",
+          "51",
+          "60",
+          "63",
+          "66"
+        ],
+        "bonus": "20",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-06-19",
+        "rawNumbers": "13 16 21 26 50",
+        "numbers": [
+          "13",
+          "16",
+          "21",
+          "26",
+          "50"
+        ],
+        "bonus": "12",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-06-16",
+        "rawNumbers": "12 20 53 67 70",
+        "numbers": [
+          "12",
+          "20",
+          "53",
+          "67",
+          "70"
+        ],
+        "bonus": "12",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-06-12",
+        "rawNumbers": "09 17 24 39 51",
+        "numbers": [
+          "09",
+          "17",
+          "24",
+          "39",
+          "51"
+        ],
+        "bonus": "03",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-06-09",
+        "rawNumbers": "09 30 36 38 40",
+        "numbers": [
+          "09",
+          "30",
+          "36",
+          "38",
+          "40"
+        ],
+        "bonus": "03",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-06-05",
+        "rawNumbers": "13 30 50 52 66",
+        "numbers": [
+          "13",
+          "30",
+          "50",
+          "52",
+          "66"
+        ],
+        "bonus": "02",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-06-02",
+        "rawNumbers": "15 26 43 48 60",
+        "numbers": [
+          "15",
+          "26",
+          "43",
+          "48",
+          "60"
+        ],
+        "bonus": "12",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-05-29",
+        "rawNumbers": "19 24 47 59 65",
+        "numbers": [
+          "19",
+          "24",
+          "47",
+          "59",
+          "65"
+        ],
+        "bonus": "07",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      }
+    ]
+  },
+  "embeds": {
+    "fetchedAt": "2026-11-29T01:48:52.384Z",
+    "videos": [
+      {
+        "id": "fb5LA2rLZfw",
+        "title": "Mega Millions Drawing 11-27-2026",
+        "published": "2026-11-28T04:53:22+00:00"
+      },
+      {
+        "id": "gCd4R218f2s",
+        "title": "Jackpot Triple Play and Fantasy 5 11-27-2026",
+        "published": "2026-11-28T04:20:18+00:00"
+      }
+    ]
+  }
+}

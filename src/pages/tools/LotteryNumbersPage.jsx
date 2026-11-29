@@ -1,4 +1,5 @@
 import { useMemo, useState } from "react";
+import { Link } from "react-router-dom";
 import ToolLayout from "../../components/ToolLayout.jsx";
 import ShareButtons from "../../components/ShareButtons.jsx";
 import AdBox from "../../components/AdBox.jsx";
@@ -437,7 +438,9 @@ function LotteryNumbersPage() {
         )}
         <p className="mb-0">
           Game rules change. If a linked chart disagrees with the number on this page, the operator chart
-          is the one to trust.
+          is the one to trust. Past Powerball and Mega Millions draws are on the{" "}
+          <Link to="/results">results pages</Link> for reading. This generator does not use them, and it
+          still does not sell tickets.
         </p>
       </MethodPanel>
 

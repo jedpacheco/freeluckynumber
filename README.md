@@ -80,4 +80,18 @@ Where things live:
 - Route titles and descriptions: `src/seo/routeMeta.js`
 - Articles: `src/content/articles/*.txt`, listed in `src/data/longArticles.js`
 - Tool guides: `src/content/guides/*.txt`
+- Draw results snapshot: `src/data/drawResults.json` (Powerball and Mega Millions from NY Open Data)
+- Community spotlights: `src/data/communitySpotlights.js` (empty until a listing is approved by hand)
 - Azure Static Web Apps config: `public/staticwebapp.config.json`
+
+## Draw results refresh
+
+`npm run build` runs `node scripts/fetch-results.mjs` first. That script downloads about six months of Powerball and Mega Millions draws from NY Open Data and a few recent videos from the official Florida Lottery YouTube feed. If a request fails, it keeps the last good section and exits 0 so the prerender still runs.
+
+A separate GitHub Actions workflow, `.github/workflows/refresh-draw-results.yml`, runs three times a day after the evening drawings (Eastern Time) and opens a pull request when the snapshot changes. It does not deploy. Merging that pull request is what starts the existing Azure workflow, because that workflow deploys on every push to `main`. No new secrets are required. NY Open Data and the YouTube feed are public, and the pull request uses the built-in `GITHUB_TOKEN`. The Azure credentials stay in the existing deploy workflow only.
+
+Pages added for this:
+- `/watch` — how to watch official drawings
+- `/results` — results hub
+- `/results/powerball` and `/results/mega-millions`
+- `/community` — hand-approved spotlights, submitted by email

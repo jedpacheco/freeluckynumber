@@ -84,7 +84,10 @@ function HomePage() {
             <Link to="/tools/lottery-number-generator">lottery number generator</Link> picks numbers at
             random and can't improve anyone's chances, and our <Link to="/odds">odds calculator</Link> and{" "}
             <Link to="/articles/lottery-myths-hot-and-cold-numbers">lottery myths article</Link> show the
-            real math.
+            real math. If you want the drawing itself, <Link to="/watch">how to watch official drawings</Link>{" "}
+            points at the operators' pages, and the <Link to="/results">results pages</Link> copy recent
+            Powerball and Mega Millions numbers from NY Open Data.{" "}
+            <Link to="/community">Community spotlights</Link> are a separate shelf the owner approves by hand.
           </p>
         </section>
       </main>

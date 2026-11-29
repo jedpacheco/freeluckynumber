@@ -1,8 +1,8 @@
 import { Link } from "react-router-dom";
 import PageHero from "../components/PageHero.jsx";
+import { CONTACT_EMAIL } from "../data/siteContact.js";
 
-// PLACEHOLDER: change CONTACT_EMAIL to a real inbox you check before publishing.
-export const CONTACT_EMAIL = "contactfreeluckynumber@gmail.com";
+export { CONTACT_EMAIL };
 
 function ContactPage() {
   return (
@@ -25,6 +25,7 @@ function ContactPage() {
             <li>Ideas for new tools or topics you'd like us to cover.</li>
             <li>Privacy questions, including requests about any information we may hold.</li>
             <li>Advertising or partnership questions.</li>
+            <li>A community spotlight. Read <Link to="/community">how that shelf works</Link> before you write, including the permission line.</li>
           </ul>
 
           <h2>A quick note</h2>

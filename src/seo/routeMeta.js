@@ -24,6 +24,26 @@ export const staticMeta = {
     title: `Articles on Lucky Numbers, Numerology and Odds | ${SITE}`,
     description: "Read plain-English articles on life path numbers, lucky numbers around the world, angel numbers, superstitions and the real math behind lottery odds."
   },
+  "/watch": {
+    title: `How to Watch Official Lottery Drawings | ${SITE}`,
+    description: "When Powerball, Mega Millions and Florida draw games happen, and where to watch the official video. LuckyVibe Daily is not affiliated with any lottery."
+  },
+  "/results": {
+    title: `Powerball and Mega Millions Results | ${SITE}`,
+    description: "Recent Powerball and Mega Millions winning numbers copied from NY Open Data, plus links to the official Florida Lottery history for Florida-only games."
+  },
+  "/results/powerball": {
+    title: `Powerball Winning Numbers | ${SITE}`,
+    description: "The latest Powerball draw and recent history from the New York State Gaming Commission dataset on NY Open Data. Official drawing records control."
+  },
+  "/results/mega-millions": {
+    title: `Mega Millions Winning Numbers | ${SITE}`,
+    description: "The latest Mega Millions draw and recent history from the New York State Gaming Commission dataset on NY Open Data. Official drawing records control."
+  },
+  "/community": {
+    title: `Community Spotlights | ${SITE}`,
+    description: "A hand-approved shelf of community links. Submit a name, one-line description, URL and optional logo by email. Listings are not AdSense units."
+  },
   "/about": {
     title: `About Us | ${SITE}`,
     description: "What LuckyVibe Daily is, why we built it, how the date-based daily number differs from the random tools, and how numerology is labeled as tradition."

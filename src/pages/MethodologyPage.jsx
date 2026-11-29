@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import PageHero from "../components/PageHero.jsx";
 import { CONTACT_EMAIL } from "./ContactPage.jsx";
 import { ODDS_CHECKED, publishedJackpotOdds } from "../data/publishedOdds.js";
+import { MEGA_SOURCE, OPEN_NY_TERMS, POWERBALL_SOURCE } from "../data/resultsSources.js";
 import { formatInteger } from "../utils/luckyUtils.js";
 
 function MethodologyPage() {
@@ -94,6 +95,22 @@ function MethodologyPage() {
               </li>
             ))}
           </ul>
+
+          <h2>Draw results</h2>
+          <p>
+            Powerball and Mega Millions numbers on the <Link to="/results">results pages</Link> are
+            copied from NY Open Data datasets published by the New York State Gaming Commission. The
+            Powerball file is the{" "}
+            <a href={POWERBALL_SOURCE.page} target="_blank" rel="noopener noreferrer">{POWERBALL_SOURCE.name}</a>{" "}
+            and the Mega Millions file is the{" "}
+            <a href={MEGA_SOURCE.page} target="_blank" rel="noopener noreferrer">{MEGA_SOURCE.name}</a>.
+            Reuse is allowed under the{" "}
+            <a href={OPEN_NY_TERMS} target="_blank" rel="noopener noreferrer">OPEN-NY terms of use</a>.
+            Both datasets say that if their numbers disagree with the certified files of the New York
+            Lottery Drawing Unit, those official drawing records control. The results pages repeat that
+            rule. Florida-only games are not copied. The hub links to the Florida Lottery history page
+            instead. A failed download keeps the last good file and does not stop the build.
+          </p>
 
           <h2>Advertising and the cookie notice</h2>
           <p>
