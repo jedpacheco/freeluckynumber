@@ -1,9 +1,141 @@
 {
   "generatedBy": "scripts/fetch-results.mjs",
   "powerball": {
-    "fetchedAt": "2026-11-29T01:48:52.384Z",
-    "since": "2026-05-29",
+    "fetchedAt": "2026-12-12T09:52:57.623Z",
+    "since": "2026-06-12",
     "draws": [
+      {
+        "drawDate": "2026-12-09",
+        "rawNumbers": "11 19 46 47 60 05",
+        "numbers": [
+          "11",
+          "19",
+          "46",
+          "47",
+          "60"
+        ],
+        "bonus": "05",
+        "multiplier": "2",
+        "extraRaw": "12 14 18 39 47 12",
+        "extraNumbers": [
+          "12",
+          "14",
+          "18",
+          "39",
+          "47"
+        ],
+        "extraBonus": "12"
+      },
+      {
+        "drawDate": "2026-12-07",
+        "rawNumbers": "03 06 19 60 69 19",
+        "numbers": [
+          "03",
+          "06",
+          "19",
+          "60",
+          "69"
+        ],
+        "bonus": "19",
+        "multiplier": "3",
+        "extraRaw": "12 15 33 38 41 20",
+        "extraNumbers": [
+          "12",
+          "15",
+          "33",
+          "38",
+          "41"
+        ],
+        "extraBonus": "20"
+      },
+      {
+        "drawDate": "2026-12-05",
+        "rawNumbers": "03 08 36 38 44 07",
+        "numbers": [
+          "03",
+          "08",
+          "36",
+          "38",
+          "44"
+        ],
+        "bonus": "07",
+        "multiplier": "2",
+        "extraRaw": "05 14 31 33 50 24",
+        "extraNumbers": [
+          "05",
+          "14",
+          "31",
+          "33",
+          "50"
+        ],
+        "extraBonus": "24"
+      },
+      {
+        "drawDate": "2026-12-02",
+        "rawNumbers": "01 28 34 39 44 16",
+        "numbers": [
+          "01",
+          "28",
+          "34",
+          "39",
+          "44"
+        ],
+        "bonus": "16",
+        "multiplier": "4",
+        "extraRaw": "05 08 17 24 66 12",
+        "extraNumbers": [
+          "05",
+          "08",
+          "17",
+          "24",
+          "66"
+        ],
+        "extraBonus": "12"
+      },
+      {
+        "drawDate": "2026-11-30",
+        "rawNumbers": "01 04 32 51 68 23",
+        "numbers": [
+          "01",
+          "04",
+          "32",
+          "51",
+          "68"
+        ],
+        "bonus": "23",
+        "multiplier": "2",
+        "extraRaw": "08 35 57 63 66 14",
+        "extraNumbers": [
+          "08",
+          "35",
+          "57",
+          "63",
+          "66"
+        ],
+        "extraBonus": "14"
+      },
+      {
+        "drawDate": "2026-11-28",
+        "rawNumbers": "01 25 38 44 67 02",
+        "numbers": [
+          "01",
+          "25",
+          "38",
+          "44",
+          "67"
+        ],
+        "bonus": "02",
+        "multiplier": "3",
+        "extraRaw": "16 26 41 54 65 14",
+        "extraNumbers": [
+          "16",
+          "26",
+          "41",
+          "54",
+          "65"
+        ],
+        "extraBonus": "14"
+      },
       {
         "drawDate": "2026-11-25",
         "rawNumbers": "23 43 57 58 68 12",
@@ -1587,133 +1719,77 @@
           "67"
         ],
         "extraBonus": "15"
-      },
-      {
-        "drawDate": "2026-06-10",
-        "rawNumbers": "12 31 38 60 66 14",
-        "numbers": [
-          "12",
-          "31",
-          "38",
-          "60",
-          "66"
-        ],
-        "bonus": "14",
-        "multiplier": "2",
-        "extraRaw": "08 35 41 42 67 11",
-        "extraNumbers": [
-          "08",
-          "35",
-          "41",
-          "42",
-          "67"
-        ],
-        "extraBonus": "11"
-      },
-      {
-        "drawDate": "2026-06-08",
-        "rawNumbers": "03 24 34 43 49 20",
-        "numbers": [
-          "03",
-          "24",
-          "34",
-          "43",
-          "49"
-        ],
-        "bonus": "20",
-        "multiplier": "3",
-        "extraRaw": "01 16 20 21 49 10",
-        "extraNumbers": [
-          "01",
-          "16",
-          "20",
-          "21",
-          "49"
-        ],
-        "extraBonus": "10"
-      },
-      {
-        "drawDate": "2026-06-06",
-        "rawNumbers": "16 32 55 59 64 03",
-        "numbers": [
-          "16",
-          "32",
-          "55",
-          "59",
-          "64"
-        ],
-        "bonus": "03",
-        "multiplier": "3",
-        "extraRaw": "03 18 26 52 54 08",
-        "extraNumbers": [
-          "03",
-          "18",
-          "26",
-          "52",
-          "54"
-        ],
-        "extraBonus": "08"
-      },
-      {
-        "drawDate": "2026-06-03",
-        "rawNumbers": "14 16 38 55 64 12",
-        "numbers": [
-          "14",
-          "16",
-          "38",
-          "55",
-          "64"
-        ],
-        "bonus": "12",
-        "multiplier": "3",
-        "extraRaw": "26 28 31 56 64 13",
-        "extraNumbers": [
-          "26",
-          "28",
-          "31",
-          "56",
-          "64"
-        ],
-        "extraBonus": "13"
-      },
-      {
-        "drawDate": "2026-06-01",
-        "rawNumbers": "02 42 47 57 58 14",
-        "numbers": [
-          "02",
-          "42",
-          "47",
-          "57",
-          "58"
-        ],
-        "bonus": "14",
-        "multiplier": "3",
-        "extraRaw": null,
-        "extraNumbers": null,
-        "extraBonus": null
-      },
-      {
-        "drawDate": "2026-05-30",
-        "rawNumbers": "01 27 35 44 52 12",
-        "numbers": [
-          "01",
-          "27",
-          "35",
-          "44",
-          "52"
-        ],
-        "bonus": "12",
-        "multiplier": "2",
-        "extraRaw": null,
-        "extraNumbers": null,
-        "extraBonus": null
       }
     ]
   },
   "megaMillions": {
-    "fetchedAt": "2026-11-29T01:48:52.384Z",
-    "since": "2026-05-29",
+    "fetchedAt": "2026-12-12T09:52:57.623Z",
+    "since": "2026-06-12",
     "draws": [
+      {
+        "drawDate": "2026-12-11",
+        "rawNumbers": "10 19 33 40 41",
+        "numbers": [
+          "10",
+          "19",
+          "33",
+          "40",
+          "41"
+        ],
+        "bonus": "01",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-12-08",
+        "rawNumbers": "29 32 42 45 57",
+        "numbers": [
+          "29",
+          "32",
+          "42",
+          "45",
+          "57"
+        ],
+        "bonus": "15",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-12-04",
+        "rawNumbers": "10 17 23 33 49",
+        "numbers": [
+          "10",
+          "17",
+          "23",
+          "33",
+          "49"
+        ],
+        "bonus": "13",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
+      {
+        "drawDate": "2026-12-01",
+        "rawNumbers": "11 26 29 31 52",
+        "numbers": [
+          "11",
+          "26",
+          "29",
+          "31",
+          "52"
+        ],
+        "bonus": "10",
+        "multiplier": null,
+        "extraRaw": null,
+        "extraNumbers": null,
+        "extraBonus": null
+      },
       {
         "drawDate": "2026-11-27",
         "rawNumbers": "08 16 18 33 48",
@@ -2497,85 +2573,21 @@
         "extraRaw": null,
         "extraNumbers": null,
         "extraBonus": null
-      },
-      {
-        "drawDate": "2026-06-09",
-        "rawNumbers": "09 30 36 38 40",
-        "numbers": [
-          "09",
-          "30",
-          "36",
-          "38",
-          "40"
-        ],
-        "bonus": "03",
-        "multiplier": null,
-        "extraRaw": null,
-        "extraNumbers": null,
-        "extraBonus": null
-      },
-      {
-        "drawDate": "2026-06-05",
-        "rawNumbers": "13 30 50 52 66",
-        "numbers": [
-          "13",
-          "30",
-          "50",
-          "52",
-          "66"
-        ],
-        "bonus": "02",
-        "multiplier": null,
-        "extraRaw": null,
-        "extraNumbers": null,
-        "extraBonus": null
-      },
-      {
-        "drawDate": "2026-06-02",
-        "rawNumbers": "15 26 43 48 60",
-        "numbers": [
-          "15",
-          "26",
-          "43",
-          "48",
-          "60"
-        ],
-        "bonus": "12",
-        "multiplier": null,
-        "extraRaw": null,
-        "extraNumbers": null,
-        "extraBonus": null
-      },
-      {
-        "drawDate": "2026-05-29",
-        "rawNumbers": "19 24 47 59 65",
-        "numbers": [
-          "19",
-          "24",
-          "47",
-          "59",
-          "65"
-        ],
-        "bonus": "07",
-        "multiplier": null,
-        "extraRaw": null,
-        "extraNumbers": null,
-        "extraBonus": null
       }
     ]
   },
   "embeds": {
-    "fetchedAt": "2026-11-29T01:48:52.384Z",
+    "fetchedAt": "2026-12-12T09:52:57.623Z",
     "videos": [
       {
-        "id": "fb5LA2rLZfw",
-        "title": "Mega Millions Drawing 11-27-2026",
-        "published": "2026-11-28T04:53:22+00:00"
+        "id": "DmfydT1wKWc",
+        "title": "Mega Millions Drawing 12-11-2026",
+        "published": "2026-12-12T04:12:12+00:00"
       },
       {
-        "id": "gCd4R218f2s",
-        "title": "Jackpot Triple Play and Fantasy 5 11-27-2026",
-        "published": "2026-11-28T04:20:18+00:00"
+        "id": "4vose3PUruo",
+        "title": "Jackpot Triple Play and Fantasy 5 12-11-2026",
+        "published": "2026-12-12T04:20:44+00:00"
       }
     ]
   }
