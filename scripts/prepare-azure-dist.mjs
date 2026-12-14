@@ -61,6 +61,34 @@ function removeOne(file, isDir) {
   }
 }
 
+// Azure Files can keep a name in the directory listing after the file itself is
+// gone. unlink and find then say "No such file or directory", and rsync fails
+// on the same name. Writing the name again creates a real file we can remove.
+function healGhost(file) {
+  const stale = `${file}.stale-${Date.now()}`;
+  try {
+    fs.renameSync(file, stale);
+    try {
+      fs.unlinkSync(stale);
+    } catch {
+      // The renamed file is not served. The original name is what blocks rsync.
+    }
+  } catch (error) {
+    console.warn(`Could not rename ${file}: ${error.code || ""} ${error.message}`);
+  }
+  if (!snapshot(path.dirname(file)).files.includes(file)) return true;
+  try {
+    const fd = fs.openSync(file, "w");
+    fs.closeSync(fd);
+    fs.unlinkSync(file);
+  } catch (error) {
+    const bytes = Buffer.from(path.basename(file)).toString("hex");
+    console.warn(`Could not recreate ${file} (${bytes}): ${error.code || ""} ${error.message}`);
+    return false;
+  }
+  return !snapshot(path.dirname(file)).files.includes(file);
+}
+
 function findDelete(dir) {
   try {
     execFileSync("find", [dir, "-mindepth", "1", "-depth", "-delete"], { stdio: "inherit" });
@@ -75,6 +103,9 @@ function emptyTree(dir) {
     for (const file of files) removeOne(file, false);
     for (const child of dirs) removeOne(child, true);
     let left = snapshot(dir);
+    if (left.files.length === 0 && left.dirs.length === 0) return true;
+    for (const file of left.files) healGhost(file);
+    left = snapshot(dir);
     if (left.files.length === 0 && left.dirs.length === 0) return true;
     findDelete(dir);
     left = snapshot(dir);
