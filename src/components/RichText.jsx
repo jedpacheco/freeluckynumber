@@ -45,6 +45,14 @@ function RichText({ text }) {
             </ul>
           );
         }
+        const numbered = b.split("\n").map((l) => l.trim()).filter(Boolean);
+        if (numbered.length > 0 && numbered.every((l) => /^\d+\.\s+/.test(l))) {
+          return (
+            <ol key={idx}>
+              {numbered.map((it, j) => <li key={j}>{renderInline(it.replace(/^\d+\.\s+/, ""), `${idx}-${j}`)}</li>)}
+            </ol>
+          );
+        }
         return <p key={idx}>{renderInline(b.replace(/\n/g, " "), idx)}</p>;
       })}
     </>

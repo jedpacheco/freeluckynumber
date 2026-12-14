@@ -118,6 +118,13 @@ test("new articles are listed, dated, and linked from the pages their frontmatte
     }
   }
 
+  const newYearBody = fs.readFileSync(path.join(root, "src/content/articles/new-year-luck-traditions-around-the-world.txt"), "utf8");
+  assert.equal(newYearBody.includes("draft-for-review"), false);
+  assert.equal(newYearBody.includes("Not published"), false);
+  assert.equal(newYearBody.includes("publish_order"), false);
+  const newYearBlock = sitemap.match(/<loc>https:\/\/freeluckynumber\.com\/articles\/new-year-luck-traditions-around-the-world<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/);
+  assert.equal(newYearBlock && newYearBlock[1], "2026-12-14");
+
   const eggBlock = sitemap.match(/<loc>https:\/\/freeluckynumber\.com\/tools\/lucky-egg-reveal<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/);
   assert.equal(eggBlock && eggBlock[1], "2026-11-17");
   const before = (sitemap.match(/<loc>/g) || []).length;
@@ -241,6 +248,30 @@ test("rendered pages explain the real methods and do not invent an ad or consent
   }
   assert.equal(titles.size, NEW_ARTICLES.length);
   assert.equal(descriptions.size, NEW_ARTICLES.length);
+
+  const newYear = {
+    slug: "new-year-luck-traditions-around-the-world",
+    title: "New Year Luck Traditions Around the World, Plus a Fun Look at 2027 | LuckyVibe Daily",
+    description: "Grapes in Spain, noodles in Japan, a lucky first guest in Scotland and peas in the American South, plus a playful look at 2027 and a simple ritual to try."
+  };
+  const newYearMeta = getMeta(`/articles/${newYear.slug}`);
+  assert.equal(newYearMeta.title, newYear.title);
+  assert.equal(newYearMeta.description, newYear.description);
+  assert.equal(newYearMeta.canonical, `/articles/${newYear.slug}`);
+  const newYearHtml = render(`/articles/${newYear.slug}`);
+  assert.match(newYearHtml, /toshikoshi soba/);
+  assert.match(newYearHtml, /first-footing/);
+  assert.match(newYearHtml, /2027 is a prime number/);
+  assert.match(newYearHtml, /<ol>/);
+  assert.match(newYearHtml, /Published <time dateTime="2026-12-14">Dec 14, 2026<\/time>/);
+  assert.match(newYearHtml, /\/articles\/why-lucky-rituals-feel-good/);
+  assert.match(newYearHtml, /\/articles\/master-numbers-11-22-33/);
+  assert.match(newYearHtml, /\/articles\/what-your-personal-year-number-means-for-2027/);
+  assert.match(newYearHtml, /\/daily/);
+  assert.equal(newYearHtml.includes("Not published"), false);
+  assert.equal(newYearHtml.includes("draft-for-review"), false);
+  assert.match(render("/articles"), new RegExp(newYear.slug));
+  assert.match(render("/daily"), new RegExp(newYear.slug));
 
   const egg = render("/tools/lucky-egg-reveal");
   assert.match(egg, /Updated <time dateTime="2026-11-17">Nov 17, 2026<\/time>/);
