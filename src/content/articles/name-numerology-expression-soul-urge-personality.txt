@@ -1,0 +1,110 @@
+If you have ever turned your name into a single number, you probably got one result and wondered what the fuss was about. Traditional numerology says a name actually holds three different numbers, and each one is meant to describe a different side of a person. They're called the **expression number**, the **soul urge number** and the **personality number**.
+
+This article is for people who already know the basics. If you've never worked out a name number, start with our guide to [how letters turn into numbers](/articles/name-numerology-letters-to-numbers) and come back. Here we'll go one step further: how each of the three numbers is calculated, a full worked example you can follow with a pencil, the few rules where traditions disagree, and what readers usually say each number means. As always, this is a tradition and a bit of fun. It isn't science, and we'll say so more than once.
+
+## A quick recap of the chart
+
+Most Western name numerology uses the Pythagorean chart. The alphabet runs in rows of nine, so the letters share values like this:
+
+| Value | Letters |
+| --- | --- |
+| 1 | A, J, S |
+| 2 | B, K, T |
+| 3 | C, L, U |
+| 4 | D, M, V |
+| 5 | E, N, W |
+| 6 | F, O, X |
+| 7 | G, P, Y |
+| 8 | H, Q, Z |
+| 9 | I, R |
+
+The name "Pythagorean" is a nod to the Greek philosopher, but the chart itself is a much more modern invention. Pythagoras did not use it, and nobody knows exactly how he would have felt about it. Treat the label as branding.
+
+## The three numbers and what they use
+
+The same name feeds all three numbers. The only difference is which letters you count.
+
+- **Expression number (also called destiny number):** every letter of the full name. Numerologists say it describes your talents and how you tackle the world.
+- **Soul urge number (also called heart's desire):** only the vowels. It's described as what you want deep down.
+- **Personality number:** only the consonants. It's described as the side of you other people see first.
+
+The usual advice is to use the full name on your birth certificate, middle names included. Plenty of people try both the birth name and the name they go by, because the second one is more fun to compare.
+
+## A worked example, step by step
+
+Let's use a made-up name: Maria Elena Torres. Take it one word at a time.
+
+Step 1: write the value of every letter.
+
+- MARIA: M(4) A(1) R(9) I(9) A(1) = 24
+- ELENA: E(5) L(3) E(5) N(5) A(1) = 19
+- TORRES: T(2) O(6) R(9) R(9) E(5) S(1) = 32
+
+Step 2: expression number. Add all three words: 24 + 19 + 32 = 75. Reduce by adding the digits: 7 + 5 = 12, and 1 + 2 = 3. So the expression number is 3.
+
+Step 3: soul urge number. Pull out the vowels only.
+
+- MARIA: A(1) + I(9) + A(1) = 11
+- ELENA: E(5) + E(5) + A(1) = 11
+- TORRES: O(6) + E(5) = 11
+
+Total: 11 + 11 + 11 = 33. Here's the interesting bit. 33 is a master number, so many numerologists stop right there and write the result as 33/6. If you reduce it fully, 3 + 3 = 6. We cover why some numbers get left alone in [master numbers 11, 22 and 33](/articles/master-numbers-11-22-33).
+
+Step 4: personality number. Now the consonants only.
+
+- MARIA: M(4) + R(9) = 13
+- ELENA: L(3) + N(5) = 8
+- TORRES: T(2) + R(9) + R(9) + S(1) = 21
+
+Total: 13 + 8 + 21 = 42. Then 4 + 2 = 6. So the personality number is 6.
+
+You can sanity check your arithmetic. The vowel total (33) plus the consonant total (42) must equal the full total (75). If it doesn't, one letter got counted twice or skipped.
+
+## Where traditions disagree
+
+Name numerology has no single rulebook, so a few small choices can change your result. It helps to know about them before you decide the math "is wrong."
+
+- When to reduce. Some people reduce each name to a single digit first and then add the results. Others add every letter and reduce once at the end, like we did above. For Maria Elena Torres, the first method gives 24 to 6, 19 to 1 and 32 to 5, and 6 + 1 + 5 = 12, which is 3 again. The answer often matches, but not always when a master number is involved.
+- The letter Y. Is it a vowel or a consonant? Many systems count Y as a vowel only when it makes a vowel sound, as in "Lynn" or "Dylan," and as a consonant at the start of a word, as in "Yolanda." Others always count it as a consonant. Pick a rule and stick to it.
+- W. A few older methods treat W as a vowel in certain words like "Powell." Most modern charts don't.
+- Accents, hyphens and apostrophes. Strip them out and use the plain letters.
+- Nicknames and married names. Some numerologists work out a number for each. Think of it as a comparison, not as a correction.
+- Chaldean versus Pythagorean. The Chaldean method uses a different letter chart and often lands on a different number. We compare both in our [name numerology basics article](/articles/name-numerology-letters-to-numbers).
+
+## What each result is traditionally said to mean
+
+Most numerology books use the same short list of keywords for the nine digits, whichever number you are reading. What changes is the "slot" the number sits in.
+
+- 1: independent, driven, likes to go first
+- 2: cooperative, patient, tuned in to others
+- 3: creative, social, expressive
+- 4: steady, practical, a builder
+- 5: curious, restless, loves variety
+- 6: caring, responsible, family-minded
+- 7: thoughtful, private, a researcher at heart
+- 8: ambitious, organized, results-focused
+- 9: generous, idealistic, big-picture
+
+Now apply them to the slots. In Maria's chart, an expression number of 3 would be read as "natural talent for creativity and communication." A soul urge of 33/6 would be read as "a deep wish to care for and teach others." A personality number of 6 would be read as "comes across as warm and dependable." Notice how well all that fits together. That is not an accident, and it brings us to the honest part.
+
+## The honest part: why it feels so accurate
+
+In 1949, the psychologist Bertram Forer gave a class of students a personality sketch and told them it was written just for them. In reality, everybody got the exact same text, made of lines like "you have a great need for other people to like and admire you." On average, the students rated it about 4.3 out of 5 for accuracy. This is now called the Forer effect or Barnum effect, and it is the main reason horoscopes, personality quizzes and number readings feel personal.
+
+Name numerology descriptions are broad, positive and flexible, so they are perfect fuel for that effect. There is also no evidence that the letters in your name shape who you become, and the whole chart depends on an alphabet that varies a lot from language to language. A name written in Arabic, Chinese or Russian would need a different chart entirely.
+
+None of that makes the exercise pointless. Numerology works well as a conversation starter and as a prompt for thinking about your own traits. Just don't pick a baby name, a business name or a major life direction because of a digit sum.
+
+## Check your math with the site calculator
+
+The [Lucky Name Calculator](/tools/lucky-name-calculator) uses the simple A = 1 through Z = 26 scheme, adds up every letter and reduces the result to one digit. Thanks to a neat property of digit sums, that final digit matches the Pythagorean total for the same letters. For Maria Elena Torres, the positions add up to 174, and 1 + 7 + 4 = 12, then 1 + 2 = 3, which is the same expression number we found by hand. Keep in mind that the tool reduces everything to a single digit, so it won't show master number stops like 33.
+
+The tool doesn't split vowels from consonants. To get the other two numbers, use the hand method above, then compare all three with your result from the [Birthday Lucky Number Calculator](/tools/birthday-lucky-number) and see which ones tell a similar story.
+
+## Sources checked for this article
+
+- [Barnum effect, Wikipedia](https://en.wikipedia.org/wiki/Barnum_effect). Summarizes Bertram Forer's 1949 classroom demonstration, in which 39 students gave an identical sketch an average accuracy rating of about 4.3 out of 5.
+- [Numerology, Wikipedia](https://en.wikipedia.org/wiki/Numerology). A general history of number-letter systems such as isopsephy and gematria, and a note that numerology is not supported by scientific evidence.
+- Bertram R. Forer, "The Fallacy of Personal Validation: A Classroom Demonstration of Gullibility," Journal of Abnormal and Social Psychology, 1949, volume 44, pages 118-123.
+
+Letter values and reduction rules here are traditional conventions, not facts of nature. How this site decides what needs a source is in [how we check our work](/methodology).
