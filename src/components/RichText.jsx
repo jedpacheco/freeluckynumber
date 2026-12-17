@@ -2,7 +2,9 @@ import { Link } from "react-router-dom";
 
 // Tiny formatter for article/guide text.
 // Blocks are separated by blank lines. "## " = heading, "### " = subheading,
-// lines starting with "- " = bullet list. Inline [text](/path) = link, **text** = bold.
+// lines starting with "- " = bullet list, "1. " = numbered list,
+// a block of "| cell | cell |" lines = table.
+// Inline [text](/path) = link, **text** = bold.
 function renderInline(text, keyBase) {
   const parts = [];
   const re = /\[([^\]]+)\]\(([^)]+)\)|\*\*([^*]+)\*\*/g;
@@ -51,6 +53,27 @@ function RichText({ text }) {
             <ol key={idx}>
               {numbered.map((it, j) => <li key={j}>{renderInline(it.replace(/^\d+\.\s+/, ""), `${idx}-${j}`)}</li>)}
             </ol>
+          );
+        }
+        const tableLines = b.split("\n").map((l) => l.trim()).filter(Boolean);
+        if (tableLines.length >= 2 && tableLines.every((l) => l.startsWith("|") && l.endsWith("|"))) {
+          const cells = (line) => line.replace(/^\|/, "").replace(/\|$/, "").split("|").map((cell) => cell.trim());
+          const isRule = (line) => /^\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)+\|?$/.test(line);
+          const header = cells(tableLines[0]);
+          const rows = tableLines.slice(1).filter((line) => !isRule(line));
+          return (
+            <table key={idx} className="letter-table">
+              <thead>
+                <tr>{header.map((cell, j) => <th key={j}>{renderInline(cell, `${idx}-h-${j}`)}</th>)}</tr>
+              </thead>
+              <tbody>
+                {rows.map((line, r) => (
+                  <tr key={r}>
+                    {cells(line).map((cell, j) => <td key={j}>{renderInline(cell, `${idx}-${r}-${j}`)}</td>)}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
           );
         }
         return <p key={idx}>{renderInline(b.replace(/\n/g, " "), idx)}</p>;

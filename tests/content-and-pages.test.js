@@ -125,6 +125,14 @@ test("new articles are listed, dated, and linked from the pages their frontmatte
   const newYearBlock = sitemap.match(/<loc>https:\/\/freeluckynumber\.com\/articles\/new-year-luck-traditions-around-the-world<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/);
   assert.equal(newYearBlock && newYearBlock[1], "2026-12-14");
 
+  const nameNumsBody = fs.readFileSync(path.join(root, "src/content/articles/name-numerology-expression-soul-urge-personality.txt"), "utf8");
+  assert.equal(nameNumsBody.includes("draft-for-review"), false);
+  assert.equal(nameNumsBody.includes("Not published"), false);
+  assert.equal(nameNumsBody.includes("Draft for Jorge"), false);
+  assert.equal(nameNumsBody.includes("publish_order"), false);
+  const nameNumsBlock = sitemap.match(/<loc>https:\/\/freeluckynumber\.com\/articles\/name-numerology-expression-soul-urge-personality<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/);
+  assert.equal(nameNumsBlock && nameNumsBlock[1], "2026-12-17");
+
   const eggBlock = sitemap.match(/<loc>https:\/\/freeluckynumber\.com\/tools\/lucky-egg-reveal<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/);
   assert.equal(eggBlock && eggBlock[1], "2026-11-17");
   const before = (sitemap.match(/<loc>/g) || []).length;
@@ -272,6 +280,33 @@ test("rendered pages explain the real methods and do not invent an ad or consent
   assert.equal(newYearHtml.includes("draft-for-review"), false);
   assert.match(render("/articles"), new RegExp(newYear.slug));
   assert.match(render("/daily"), new RegExp(newYear.slug));
+
+  const nameNums = {
+    slug: "name-numerology-expression-soul-urge-personality",
+    title: "Expression, Soul Urge and Personality Numbers: How to Calculate Them | LuckyVibe Daily",
+    description: "How to calculate the expression, soul urge and personality numbers from a name, with a worked example, the master number rule and an honest reality check."
+  };
+  const nameNumsMeta = getMeta(`/articles/${nameNums.slug}`);
+  assert.equal(nameNumsMeta.title, nameNums.title);
+  assert.equal(nameNumsMeta.description, nameNums.description);
+  assert.equal(nameNumsMeta.canonical, `/articles/${nameNums.slug}`);
+  const nameNumsHtml = render(`/articles/${nameNums.slug}`);
+  assert.match(nameNumsHtml, /expression number/);
+  assert.match(nameNumsHtml, /Maria Elena Torres/);
+  assert.match(nameNumsHtml, /<table/);
+  assert.match(nameNumsHtml, /A, J, S/);
+  assert.match(nameNumsHtml, /Forer effect/);
+  assert.match(nameNumsHtml, /Published <time dateTime="2026-12-17">Dec 17, 2026<\/time>/);
+  assert.match(nameNumsHtml, /\/articles\/name-numerology-letters-to-numbers/);
+  assert.match(nameNumsHtml, /\/articles\/master-numbers-11-22-33/);
+  assert.match(nameNumsHtml, /\/articles\/what-your-life-path-number-says-about-you/);
+  assert.match(nameNumsHtml, /\/tools\/lucky-name-calculator/);
+  assert.match(nameNumsHtml, /\/tools\/birthday-lucky-number/);
+  assert.match(nameNumsHtml, /\/methodology/);
+  assert.equal(nameNumsHtml.includes("Not published"), false);
+  assert.equal(nameNumsHtml.includes("Draft for Jorge"), false);
+  assert.equal(nameNumsHtml.includes("publish_order"), false);
+  assert.match(render("/articles"), new RegExp(nameNums.slug));
 
   const egg = render("/tools/lucky-egg-reveal");
   assert.match(egg, /Updated <time dateTime="2026-11-17">Nov 17, 2026<\/time>/);
