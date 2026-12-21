@@ -133,6 +133,14 @@ test("new articles are listed, dated, and linked from the pages their frontmatte
   const nameNumsBlock = sitemap.match(/<loc>https:\/\/freeluckynumber\.com\/articles\/name-numerology-expression-soul-urge-personality<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/);
   assert.equal(nameNumsBlock && nameNumsBlock[1], "2026-12-17");
 
+  const fortuneBody = fs.readFileSync(path.join(root, "src/content/articles/fortune-cookies-and-the-fun-of-a-random-phrase.txt"), "utf8");
+  assert.equal(fortuneBody.includes("draft-for-review"), false);
+  assert.equal(fortuneBody.includes("Not published"), false);
+  assert.equal(fortuneBody.includes("Draft for Jorge"), false);
+  assert.equal(fortuneBody.includes("publish_order"), false);
+  const fortuneBlock = sitemap.match(/<loc>https:\/\/freeluckynumber\.com\/articles\/fortune-cookies-and-the-fun-of-a-random-phrase<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/);
+  assert.equal(fortuneBlock && fortuneBlock[1], "2026-12-21");
+
   const eggBlock = sitemap.match(/<loc>https:\/\/freeluckynumber\.com\/tools\/lucky-egg-reveal<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/);
   assert.equal(eggBlock && eggBlock[1], "2026-11-17");
   const before = (sitemap.match(/<loc>/g) || []).length;
@@ -307,6 +315,32 @@ test("rendered pages explain the real methods and do not invent an ad or consent
   assert.equal(nameNumsHtml.includes("Draft for Jorge"), false);
   assert.equal(nameNumsHtml.includes("publish_order"), false);
   assert.match(render("/articles"), new RegExp(nameNums.slug));
+
+  const fortune = {
+    slug: "fortune-cookies-and-the-fun-of-a-random-phrase",
+    title: "Fortune Cookie History and Why a Random Phrase Is So Fun | LuckyVibe Daily",
+    description: "Where fortune cookies really came from, how one batch of cookies caused a famous 2005 Powerball surprise, and why a tiny random reveal feels so good."
+  };
+  const fortuneMeta = getMeta(`/articles/${fortune.slug}`);
+  assert.equal(fortuneMeta.title, fortune.title);
+  assert.equal(fortuneMeta.description, fortune.description);
+  assert.equal(fortuneMeta.canonical, `/articles/${fortune.slug}`);
+  const fortuneHtml = render(`/articles/${fortune.slug}`);
+  assert.match(fortuneHtml, /tsujiura senbei/);
+  assert.match(fortuneHtml, /110 people/);
+  assert.match(fortuneHtml, /Bertram Forer/);
+  assert.match(fortuneHtml, /Published <time dateTime="2026-12-21">Dec 21, 2026<\/time>/);
+  assert.match(fortuneHtml, /\/tools\/lucky-egg-reveal/);
+  assert.match(fortuneHtml, /\/articles\/lottery-myths-hot-and-cold-numbers/);
+  assert.match(fortuneHtml, /\/articles\/gamblers-fallacy-explained/);
+  assert.match(fortuneHtml, /\/articles\/birthday-numbers-and-the-lottery/);
+  assert.match(fortuneHtml, /\/articles\/why-lucky-rituals-feel-good/);
+  assert.match(fortuneHtml, /\/daily/);
+  assert.match(fortuneHtml, /\/methodology/);
+  assert.equal(fortuneHtml.includes("Not published"), false);
+  assert.equal(fortuneHtml.includes("Draft for Jorge"), false);
+  assert.equal(fortuneHtml.includes("publish_order"), false);
+  assert.match(render("/articles"), new RegExp(fortune.slug));
 
   const egg = render("/tools/lucky-egg-reveal");
   assert.match(egg, /Updated <time dateTime="2026-11-17">Nov 17, 2026<\/time>/);

@@ -1,0 +1,68 @@
+You finish the meal, the check arrives and so does a small, crisp cookie with a slip of paper inside. Almost everyone does the same thing next. You crack it open, read the line out loud and decide whether the table should believe it.
+
+A fortune cookie is one of the smallest, cheapest, silliest little rituals in everyday life, and it works every time. This article looks at where the cookie really came from, a true story about what happened when thousands of lottery players trusted the lucky numbers on one, and why a short random reveal is such a satisfying thing to do. Along the way, we'll explain how our own [Crack the Lucky Egg](/tools/lucky-egg-reveal) tool does the same trick.
+
+## The cookie isn't from China
+
+Surprise number one: fortune cookies are not a traditional Chinese food. According to a HISTORY article on the topic, which draws on Jennifer 8. Lee's book *The Fortune Cookie Chronicles*, the closest ancestor is a Japanese cracker called **tsujiura senbei**, or "fortune cracker." Japanese researcher Yasuko Nakamachi found them still being made at a family bakery near a Shinto shrine outside Kyoto, and also found storybooks from 1878 showing an apprentice baking them. Those crackers were larger and darker than the cookies we know, flavored with sesame and miso, and the paper fortune was tucked into the fold instead of the hollow middle.
+
+Lee's research suggests the idea probably reached the United States with Japanese immigrants who settled in California and Hawaii in the decades around 1900. A few bakeries made similar crackers, and, as a result, the origin is still argued over. One often-told story points to the Japanese Tea Garden in San Francisco's Golden Gate Park, which served cookies made by a bakery called Benkyodo. Other businesses in Los Angeles, including the confectioner Fugetsu-do and the Hong Kong Noodle Company, have also been credited. A San Francisco "Court of Historical Review" once took up the question and ruled for San Francisco, which Los Angeles did not take well.
+
+## How it ended up in Chinese restaurants
+
+The cookie moved into Chinese restaurants for two reasons that were mostly about timing. Early in the 20th century, Japanese immigrants sometimes ran Chinese-style restaurants because chop suey and similar dishes were popular and raw fish was not. Americans also liked a sweet ending to a meal, so a little cookie with the check made sense.
+
+Then came World War II. When more than 100,000 Japanese Americans were forced into internment camps, many Japanese American bakeries closed, and Chinese American businesses took over the cookie. Today the business is huge. HISTORY reports that Wonton Food in New York, the largest maker, turns out more than 4 million cookies a day. The cookie is also a very American thing. Lee notes that using fortune cookies as a symbol of Chinese culture is misleading, since they are, in her words, distinctly American.
+
+## Fortune slips at temples
+
+The paper strip is where the family tree gets interesting. In Japan, many shrines and temples sell **omikuji**, random fortunes on paper strips that you draw for a small offering. One of the people who claims to have invented the cookie in California, Seiichi Kito of Fugetsu-do, said he got the idea of putting a message in a cookie from omikuji. Whether or not that exact story is right, the pieces fit: a paper fortune drawn by chance, wrapped in a little treat.
+
+## The story of the lucky numbers
+
+Now the part that makes it a good dinner-table tale. Many fortune cookies print a set of "lucky numbers" on the back of the slip. On March 30, 2005, a lot of people took them seriously.
+
+That night's Powerball drawing produced a very odd result. Lottery officials expected about four or five second-prize winners, meaning players who matched the five white balls but missed the Powerball. Instead, **110 people** came forward. Officials suspected fraud. According to a *New York Times* report by Jennifer 8. Lee, the winning five-number combination, 22, 28, 32, 33 and 39, was one that players had chosen because it was printed as "lucky numbers" on fortune cookies, all made at one factory in Queens run by Wonton Food. Snopes also checked the story and rated it true.
+
+The payouts for the 110 second-prize winners came to almost $19 million, which was a big surprise for a lottery that keeps a $25 million reserve for odd situations. Here's the funniest detail. The Powerball number that went with the cookie numbers was 40, and the number drawn was 42. If the cookies had gotten that last digit right, all 110 players would have been jackpot winners and would have shared the $13.8 million prize.
+
+There are two honest takeaways here. First, the cookie did not predict anything. It handed a lot of people the same set of numbers, and that same set happened to match. A fortune cookie can't see the future, and no printed number is any likelier to be drawn than any other. We explain why in [lottery myths](/articles/lottery-myths-hot-and-cold-numbers) and [the gambler's fallacy](/articles/gamblers-fallacy-explained).
+
+Second, and this is the useful part, when lots of people choose the same numbers, a win gets split into smaller pieces. This is why popular patterns like birthdays can be a worse way to pick, even though every combination is equally likely to be drawn. We go into that in [birthday numbers and the lottery](/articles/birthday-numbers-and-the-lottery). The fortune cookie story is the friendliest example anyone has ever come up with.
+
+## Why a tiny reveal feels so good
+
+So why do we love cracking these open? Nobody has a single proven answer, but a few reasons are easy to see.
+
+- **It's a pause.** Cracking a cookie, an egg or a card marks a little break in the day. That is the same reason people like the idea we explored in [why lucky rituals feel good](/articles/why-lucky-rituals-feel-good).
+- **The suspense is small and safe.** You can't lose anything, so you can just enjoy not knowing.
+- **Vague lines feel personal.** The psychologist Bertram Forer showed in 1949 that people rate a general description as highly accurate when they think it was written for them. In his classroom demonstration, students rated an identical text about 4.3 out of 5. A line like "a pleasant surprise is waiting for you" works for nearly everybody.
+- It's easy to share. A short line is made for reading out loud and passing around.
+
+## How the Lucky Egg works
+
+Our [Crack the Lucky Egg](/tools/lucky-egg-reveal) tool is the same idea in a different shell. When you crack the egg, the page picks one phrase at random from a fixed list of eight lucky phrases, using your browser's built-in random function. A few facts that are good to know:
+
+- The phrases are general and encouraging. They aren't based on the date, on anything you type or on you.
+- You can crack as many eggs as you like. Repeats are completely normal, since every crack is a fresh random pick. If you get the same phrase twice, that isn't a sign of anything. It's just how chance works.
+- Nothing you do on the page is stored or sent to us.
+
+That's the whole trick. No prediction, no hidden meaning, just a small surprise for a small break.
+
+## A few fun ways to use a random phrase
+
+- Start a group chat with a "phrase of the day" and see who gets the funniest one.
+- Use it as a conversation starter at a family dinner.
+- Write your own list of eight phrases for a classroom or a party, then draw from a bowl.
+- If you want something more personal, try the [Daily Lucky Number](/daily) instead. It is the same for everyone on the same date and has its own short message.
+
+## Sources checked for this article
+
+- [The Surprising Origins of the Fortune Cookie, HISTORY](https://www.history.com/articles/fortune-cookies-invented-chinese-japanese). Covers tsujiura senbei, Yasuko Nakamachi's findings, the competing California origin claims, the effect of World War II internment and Wonton Food's production.
+- [Fortune cookie, Wikipedia](https://en.wikipedia.org/wiki/Fortune_cookie). Background on tsujiura senbei, the Court of Historical Review ruling and Seiichi Kito's omikuji claim.
+- [Omikuji, Wikipedia](https://en.wikipedia.org/wiki/Omikuji). Explains omikuji as random fortunes on paper strips at Japanese shrines and temples.
+- [Who Needs Giacomo? Bet on the Fortune Cookie, The New York Times, May 11, 2005](https://web.archive.org/web/20111226121908/http:/www.nytimes.com/2005/05/11/nyregion/11fortune.html). Reports the March 30, 2005 Powerball drawing, the 110 second-prize winners, the winning numbers and the lottery's payout.
+- [Did Winning Lottery Numbers Come from a Fortune Cookie?, Snopes](https://www.snopes.com/fact-check/fortune-cookie-fortune/). Confirms the story and the 40 versus 42 Powerball detail.
+- Bertram R. Forer, "The Fallacy of Personal Validation," Journal of Abnormal and Social Psychology, 1949, volume 44, pages 118-123.
+
+How this site decides what needs a source is in [how we check our work](/methodology).
