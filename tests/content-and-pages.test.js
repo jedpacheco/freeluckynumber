@@ -141,6 +141,14 @@ test("new articles are listed, dated, and linked from the pages their frontmatte
   const fortuneBlock = sitemap.match(/<loc>https:\/\/freeluckynumber\.com\/articles\/fortune-cookies-and-the-fun-of-a-random-phrase<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/);
   assert.equal(fortuneBlock && fortuneBlock[1], "2026-12-21");
 
+  const wheelBody = fs.readFileSync(path.join(root, "src/content/articles/when-a-decision-wheel-actually-helps.txt"), "utf8");
+  assert.equal(wheelBody.includes("draft-for-review"), false);
+  assert.equal(wheelBody.includes("Not published"), false);
+  assert.equal(wheelBody.includes("Draft for Jorge"), false);
+  assert.equal(wheelBody.includes("publish_order"), false);
+  const wheelBlock = sitemap.match(/<loc>https:\/\/freeluckynumber\.com\/articles\/when-a-decision-wheel-actually-helps<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/);
+  assert.equal(wheelBlock && wheelBlock[1], "2026-12-24");
+
   const eggBlock = sitemap.match(/<loc>https:\/\/freeluckynumber\.com\/tools\/lucky-egg-reveal<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/);
   assert.equal(eggBlock && eggBlock[1], "2026-11-17");
   const before = (sitemap.match(/<loc>/g) || []).length;
@@ -341,6 +349,33 @@ test("rendered pages explain the real methods and do not invent an ad or consent
   assert.equal(fortuneHtml.includes("Draft for Jorge"), false);
   assert.equal(fortuneHtml.includes("publish_order"), false);
   assert.match(render("/articles"), new RegExp(fortune.slug));
+
+  const wheel = {
+    slug: "when-a-decision-wheel-actually-helps",
+    title: "When a Decision Wheel Helps, and When You Shouldn't Use One | LuckyVibe Daily",
+    description: "When spinning a decision wheel is a smart shortcut, when it's a bad idea, what the research on too many choices says and how to set up a good spin."
+  };
+  const wheelMeta = getMeta(`/articles/${wheel.slug}`);
+  assert.equal(wheelMeta.title, wheel.title);
+  assert.equal(wheelMeta.description, wheel.description);
+  assert.equal(wheelMeta.canonical, `/articles/${wheel.slug}`);
+  const wheelHtml = render(`/articles/${wheel.slug}`);
+  assert.match(wheelHtml, /decision fatigue/);
+  assert.match(wheelHtml, /choice overload/);
+  assert.match(wheelHtml, /Martin Hagger/);
+  assert.match(wheelHtml, /Steven Levitt/);
+  assert.match(wheelHtml, /<ol>/);
+  assert.match(wheelHtml, /Published <time dateTime="2026-12-24">Dec 24, 2026<\/time>/);
+  assert.match(wheelHtml, /\/tools\/random-decision-picker/);
+  assert.match(wheelHtml, /\/articles\/how-to-use-a-random-picker-to-decide-faster/);
+  assert.match(wheelHtml, /\/articles\/how-random-number-generators-work/);
+  assert.match(wheelHtml, /\/articles\/gamblers-fallacy-explained/);
+  assert.match(wheelHtml, /\/articles\/lottery-myths-hot-and-cold-numbers/);
+  assert.match(wheelHtml, /\/methodology/);
+  assert.equal(wheelHtml.includes("Not published"), false);
+  assert.equal(wheelHtml.includes("Draft for Jorge"), false);
+  assert.equal(wheelHtml.includes("publish_order"), false);
+  assert.match(render("/articles"), new RegExp(wheel.slug));
 
   const egg = render("/tools/lucky-egg-reveal");
   assert.match(egg, /Updated <time dateTime="2026-11-17">Nov 17, 2026<\/time>/);
