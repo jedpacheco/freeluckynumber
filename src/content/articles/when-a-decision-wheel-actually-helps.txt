@@ -1,0 +1,92 @@
+Picture a group chat at 6:40 on a weeknight. Four people, three restaurant ideas and a long run of "I don't care, you pick." Ten minutes later, nobody has picked anything and everyone is a little annoyed. This is the exact moment a decision wheel was invented for.
+
+Spinning a wheel can feel like a gimmick, and sometimes it is. But used on the right kind of choice, it's a genuinely useful tool, and used on the wrong kind it can lead you somewhere you wouldn't have chosen. This guide is about telling those two situations apart.
+
+If you want a quick set of tips and a trick for reading your own reaction to a coin flip, our article on [how to use a random picker to make decisions faster](/articles/how-to-use-a-random-picker-to-decide-faster) covers that. Here we'll look at the bigger question: which decisions belong on a wheel, which don't, and how to set one up so it works.
+
+## What the research says about "too many choices"
+
+You've probably heard that too many options wear us out. Two popular ideas sit behind it: **decision fatigue** (making lots of choices drains you) and **choice overload** (a big menu makes it harder to choose and less satisfying afterward). Both feel true. Most of us have stood in a store aisle and quietly given up.
+
+The science is shakier than the headlines, though, and it helps to know that before you rely on a wheel for the "right" reasons.
+
+- **Decision fatigue** is tied to the idea that willpower runs on a limited tank, often called ego depletion. In 2016, a large preregistered study across many labs, led by Martin Hagger, tried to reproduce a classic ego depletion experiment and found an effect close to zero. That doesn't mean being tired never affects your choices. It does mean the neat "willpower tank" explanation isn't solid.
+- **Choice overload** has the same story. A 2010 meta-analysis by Benjamin Scheibehenne, Rainer Greifeneder and Peter Todd looked at 50 experiments with more than 5,000 participants. They found an average effect of "virtually zero," with a lot of variation from study to study. In some settings, people clearly struggled with more options. In others, more options helped.
+
+So why bother with a wheel? Not because it cures a scientifically proven problem, but for a plainer reason. A stalled decision has a cost of its own. The time, the awkward silence, the "no, you pick." A wheel replaces all that with a few seconds and a result that nobody can blame on anyone else.
+
+## The best uses: small, equal and reversible
+
+A wheel is at its best when three things are true.
+
+1. **The options are close in value.** You'd be fine with any of them. Dinner is the classic example.
+2. **The decision is small or easy to undo.** If you don't like the movie, you can pick a different one next week.
+3. Nobody has a strong feeling. The wheel is a referee for a tie, not a judge for a fight.
+
+Some good, everyday examples:
+
+- Where to eat, what to cook, which takeout place to order from
+- Which movie, show or game to start tonight
+- Who goes first, who gets the front seat, who picks the music
+- Which chore to tackle first when the list is long
+- Picking a name from a class list or a giveaway among friends, as long as everyone agrees to the rules first
+- Breaking a tie in a family argument over something small
+
+For group choices, there's an extra benefit. A wheel is neutral. Nobody can say the oldest sibling or the loudest friend got their way.
+
+## A smart setup: only put acceptable choices on the wheel
+
+Here's the single best tip for a wheel that makes everyone happy. Before you spin, take off anything you'd be upset to land on. If somebody groans at the thought of Thai food, delete Thai food. What's left is a list where every result is something people can live with.
+
+A few more setup ideas:
+
+- Keep it short. Two to eight options is the sweet spot. Past that, the slices get hard to read, and it's usually better to narrow the list first.
+- Use two rounds for big lists. Spin once to pick a category (pizza, tacos, sushi), then spin again for the specific place.
+- Weight things by repeating them. If you want a favorite to come up more often, add it twice. This is honest, and it makes everyone's expectations clear.
+- Agree on the rules first. Decide before the spin whether the result is final. If you allow one re-spin, say so up front, so nobody feels tricked.
+
+## The disappointment test
+
+One more way a wheel can help is as a mirror. Spin it, and pay attention to your first reaction. Relief or a shrug means the result is fine. A small sinking feeling means you were secretly hoping for something else, and now you know what that is. In that case, you've learned your real preference in two seconds, and you're allowed to go with it. The wheel did its job even if you ignore it.
+
+## When you shouldn't use a wheel
+
+Some decisions deserve more than a spin. Please keep a wheel away from these.
+
+- Health. Whether to see a doctor, take a medication or skip a treatment is not a coin-flip question.
+- Money. Big purchases, loans, investments and anything involving a deadline for payment need real thought. This goes double for gambling or lottery choices, where no pick can improve your odds, as we explain in [lottery myths](/articles/lottery-myths-hot-and-cold-numbers).
+- Legal and safety questions. If a mistake could hurt someone, use real information and real advice.
+- Relationships. "Should I stay or go?" is not a wheel question, and neither is "who should I apologize to?"
+- Anything where one option is clearly better. If you could find out which is best with a quick search, do the search.
+- Decisions that affect other people who weren't asked. A wheel is fair only if everyone agreed to use it.
+
+A reliable rule of thumb is the one we use on our tool page: if you'd be upset about one of the options, don't put it on the wheel.
+
+## What about big decisions and coin flips?
+
+You may have seen headlines about a study in which people flipped a coin to help decide big life changes. The economist Steven Levitt ran it, and it was published in 2021 in the *Review of Economic Studies*. People who were torn about a major choice, like quitting a job, flipped a virtual coin where heads meant "make the change." Those told to make the change were more likely to do it, and, on average, they were happier six months later than those told to stay put.
+
+It's a fascinating result, but it doesn't say "let a coin run your life." The people in the study were already stuck on a hard decision and had volunteered to try it. Levitt's own reading was that people may be too cautious when facing life-changing choices. In other words, the useful part may be that a coin can nudge you off the fence, and what you do after it lands is still your call. If a coin flip makes you feel strongly one way, that's information. If it doesn't, don't use it as an excuse to skip the thinking.
+
+## How the wheel picks the result
+
+Curious how it works? On our [Random Decision Picker](/tools/random-decision-picker), you type in your options and spin. The tool uses your browser's built-in random number function to choose the result, and every option has the same chance. The spinning animation is just for show. It doesn't affect the outcome, and nothing you type is sent to us.
+
+Two things worth remembering. First, random doesn't mean "evenly spread out." You can land on the same option twice in a row, and that's normal, not a bug. If that sounds confusing, [the gambler's fallacy explained](/articles/gamblers-fallacy-explained) walks through why. Second, if you want to know more about the technology, our guide to [how random number generators work](/articles/how-random-number-generators-work) has the details.
+
+## A quick checklist before you spin
+
+- Would I be fine with every option on the wheel?
+- Is this small and easy to undo?
+- Do the people involved agree to follow the result?
+- Am I using the wheel to save time, and not to avoid a conversation?
+
+If you can say yes to all four, spin away. If not, take a few minutes to think it through first. Then, when you get back to the pizza versus tacos debate, the wheel will still be there.
+
+## Sources checked for this article
+
+- [Benjamin Scheibehenne, Rainer Greifeneder and Peter M. Todd, "Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload," Journal of Consumer Research, 2010, volume 37, issue 3, pages 409-425](https://econpapers.repec.org/RePEc:oup:jconrs:v:37:y:2010:i:3:p:409-425). A meta-analysis of 63 conditions from 50 experiments (5,036 participants) that found a mean effect size of virtually zero, with large differences between studies.
+- [Martin S. Hagger and colleagues, "A Multilab Preregistered Replication of the Ego-Depletion Effect," Perspectives on Psychological Science, 2016, volume 11, pages 546-573](https://doi.org/10.1177/1745691616652873). A many-lab attempt to reproduce an ego depletion experiment.
+- [Steven D. Levitt, "Heads or Tails: The Impact of a Coin Toss on Major Life Decisions and Subsequent Happiness," NBER Working Paper 22487](https://www.nber.org/papers/w22487). The coin-flip field experiment, later published in the Review of Economic Studies.
+
+How this site decides what needs a source is in [how we check our work](/methodology).
