@@ -149,6 +149,14 @@ test("new articles are listed, dated, and linked from the pages their frontmatte
   const wheelBlock = sitemap.match(/<loc>https:\/\/freeluckynumber\.com\/articles\/when-a-decision-wheel-actually-helps<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/);
   assert.equal(wheelBlock && wheelBlock[1], "2026-12-24");
 
+  const eightBody = fs.readFileSync(path.join(root, "src/content/articles/why-8-is-lucky-in-china-and-4-is-not.txt"), "utf8");
+  assert.equal(eightBody.includes("draft-for-review"), false);
+  assert.equal(eightBody.includes("Not published"), false);
+  assert.equal(eightBody.includes("Draft for Jorge"), false);
+  assert.equal(eightBody.includes("publish_order"), false);
+  const eightBlock = sitemap.match(/<loc>https:\/\/freeluckynumber\.com\/articles\/why-8-is-lucky-in-china-and-4-is-not<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/);
+  assert.equal(eightBlock && eightBlock[1], "2026-12-28");
+
   const eggBlock = sitemap.match(/<loc>https:\/\/freeluckynumber\.com\/tools\/lucky-egg-reveal<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/);
   assert.equal(eggBlock && eggBlock[1], "2026-11-17");
   const before = (sitemap.match(/<loc>/g) || []).length;
@@ -376,6 +384,33 @@ test("rendered pages explain the real methods and do not invent an ad or consent
   assert.equal(wheelHtml.includes("Draft for Jorge"), false);
   assert.equal(wheelHtml.includes("publish_order"), false);
   assert.match(render("/articles"), new RegExp(wheel.slug));
+
+  const eight = {
+    slug: "why-8-is-lucky-in-china-and-4-is-not",
+    title: "Why 8 Is Lucky in China and 4 Is Unlucky: The Sound-Alike Story | LuckyVibe Daily",
+    description: "The wordplay behind lucky 8 and unlucky 4 in Chinese-speaking communities, with real examples from phone auctions, apartment prices and the Beijing Olympics."
+  };
+  const eightMeta = getMeta(`/articles/${eight.slug}`);
+  assert.equal(eightMeta.title, eight.title);
+  assert.equal(eightMeta.description, eight.description);
+  assert.equal(eightMeta.canonical, `/articles/${eight.slug}`);
+  const eightHtml = render(`/articles/${eight.slug}`);
+  assert.match(eightHtml, /8:08 pm on August 8, 2008/);
+  assert.match(eightHtml, /tetraphobia/);
+  assert.match(eightHtml, /8888-8888/);
+  assert.match(eightHtml, /Matthew Shum/);
+  assert.match(eightHtml, /5201314/);
+  assert.match(eightHtml, /Published <time dateTime="2026-12-28">Dec 28, 2026<\/time>/);
+  assert.match(eightHtml, /\/daily/);
+  assert.match(eightHtml, /\/articles\/lucky-and-unlucky-numbers-around-the-world/);
+  assert.match(eightHtml, /\/articles\/why-is-13-unlucky/);
+  assert.match(eightHtml, /\/articles\/why-7-is-the-luckiest-number/);
+  assert.match(eightHtml, /\/articles\/birthday-numbers-and-the-lottery/);
+  assert.match(eightHtml, /\/methodology/);
+  assert.equal(eightHtml.includes("Not published"), false);
+  assert.equal(eightHtml.includes("Draft for Jorge"), false);
+  assert.equal(eightHtml.includes("publish_order"), false);
+  assert.match(render("/articles"), new RegExp(eight.slug));
 
   const egg = render("/tools/lucky-egg-reveal");
   assert.match(egg, /Updated <time dateTime="2026-11-17">Nov 17, 2026<\/time>/);
