@@ -131,7 +131,8 @@ test("new articles are listed, dated, and linked from the pages their frontmatte
   assert.equal(nameNumsBody.includes("Draft for Jorge"), false);
   assert.equal(nameNumsBody.includes("publish_order"), false);
   const nameNumsBlock = sitemap.match(/<loc>https:\/\/freeluckynumber\.com\/articles\/name-numerology-expression-soul-urge-personality<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/);
-  assert.equal(nameNumsBlock && nameNumsBlock[1], "2026-12-17");
+  assert.equal(nameNumsBlock && nameNumsBlock[1], "2026-12-31");
+  assert.match(nameNumsBody, /\/articles\/what-numbers-1-through-9-mean-in-numerology/);
 
   const fortuneBody = fs.readFileSync(path.join(root, "src/content/articles/fortune-cookies-and-the-fun-of-a-random-phrase.txt"), "utf8");
   assert.equal(fortuneBody.includes("draft-for-review"), false);
@@ -156,6 +157,21 @@ test("new articles are listed, dated, and linked from the pages their frontmatte
   assert.equal(eightBody.includes("publish_order"), false);
   const eightBlock = sitemap.match(/<loc>https:\/\/freeluckynumber\.com\/articles\/why-8-is-lucky-in-china-and-4-is-not<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/);
   assert.equal(eightBlock && eightBlock[1], "2026-12-28");
+
+  const digitsBody = fs.readFileSync(path.join(root, "src/content/articles/what-numbers-1-through-9-mean-in-numerology.txt"), "utf8");
+  assert.equal(digitsBody.includes("draft-for-review"), false);
+  assert.equal(digitsBody.includes("Not published"), false);
+  assert.equal(digitsBody.includes("Draft for Jorge"), false);
+  assert.equal(digitsBody.includes("publish_order"), false);
+  assert.equal(digitsBody.includes("status: approved"), false);
+  assert.match(digitsBody, /\*\*6: the caretaker\.\*\*/);
+  assert.match(digitsBody, /\*\*7: the thinker\.\*\*/);
+  assert.match(digitsBody, /\*\*8: the builder of results\.\*\*/);
+  assert.match(digitsBody, /\*\*9: the finisher\.\*\*/);
+  assert.match(digitsBody, /\/articles\/name-numerology-letters-to-numbers/);
+  assert.match(digitsBody, /\/articles\/name-numerology-expression-soul-urge-personality/);
+  const digitsBlock = sitemap.match(/<loc>https:\/\/freeluckynumber\.com\/articles\/what-numbers-1-through-9-mean-in-numerology<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/);
+  assert.equal(digitsBlock && digitsBlock[1], "2026-12-31");
 
   const eggBlock = sitemap.match(/<loc>https:\/\/freeluckynumber\.com\/tools\/lucky-egg-reveal<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/);
   assert.equal(eggBlock && eggBlock[1], "2026-11-17");
@@ -321,6 +337,8 @@ test("rendered pages explain the real methods and do not invent an ad or consent
   assert.match(nameNumsHtml, /A, J, S/);
   assert.match(nameNumsHtml, /Forer effect/);
   assert.match(nameNumsHtml, /Published <time dateTime="2026-12-17">Dec 17, 2026<\/time>/);
+  assert.match(nameNumsHtml, /Updated <time dateTime="2026-12-31">Dec 31, 2026<\/time>/);
+  assert.match(nameNumsHtml, /\/articles\/what-numbers-1-through-9-mean-in-numerology/);
   assert.match(nameNumsHtml, /\/articles\/name-numerology-letters-to-numbers/);
   assert.match(nameNumsHtml, /\/articles\/master-numbers-11-22-33/);
   assert.match(nameNumsHtml, /\/articles\/what-your-life-path-number-says-about-you/);
@@ -411,6 +429,39 @@ test("rendered pages explain the real methods and do not invent an ad or consent
   assert.equal(eightHtml.includes("Draft for Jorge"), false);
   assert.equal(eightHtml.includes("publish_order"), false);
   assert.match(render("/articles"), new RegExp(eight.slug));
+
+  const digits = {
+    slug: "what-numbers-1-through-9-mean-in-numerology",
+    title: "Numerology Numbers 1 to 9: What Each One Means (Calm, Complete Guide) | LuckyVibe Daily",
+    description: "A clear guide to what numerology numbers 1 through 9 traditionally mean, where the ideas came from and how seriously to take them."
+  };
+  const digitsMeta = getMeta(`/articles/${digits.slug}`);
+  assert.equal(digitsMeta.title, digits.title);
+  assert.equal(digitsMeta.description, digits.description);
+  assert.equal(digitsMeta.canonical, `/articles/${digits.slug}`);
+  const digitsHtml = render(`/articles/${digits.slug}`);
+  assert.match(digitsHtml, /casting out nines/);
+  assert.match(digitsHtml, /L\. Dow Balliett/);
+  assert.match(digitsHtml, /Barnum or Forer effect/);
+  assert.match(digitsHtml, /<table/);
+  assert.match(digitsHtml, /<strong>6: the caretaker\.<\/strong>/);
+  assert.match(digitsHtml, /<strong>9: the finisher\.<\/strong>/);
+  assert.match(digitsHtml, /Published <time dateTime="2026-12-31">Dec 31, 2026<\/time>/);
+  assert.match(digitsHtml, /Updated <time dateTime="2026-12-31">Dec 31, 2026<\/time>/);
+  assert.match(digitsHtml, /\/tools\/birthday-lucky-number/);
+  assert.match(digitsHtml, /\/articles\/master-numbers-11-22-33/);
+  assert.match(digitsHtml, /\/articles\/why-7-is-the-luckiest-number/);
+  assert.match(digitsHtml, /\/articles\/what-your-life-path-number-says-about-you/);
+  assert.match(digitsHtml, /\/articles\/what-your-personal-year-number-means-for-2027/);
+  assert.match(digitsHtml, /\/articles\/name-numerology-letters-to-numbers/);
+  assert.match(digitsHtml, /\/articles\/name-numerology-expression-soul-urge-personality/);
+  assert.match(digitsHtml, /\/articles\/lucky-and-unlucky-numbers-around-the-world/);
+  assert.match(digitsHtml, /\/articles\/lottery-myths-hot-and-cold-numbers/);
+  assert.match(digitsHtml, /\/methodology/);
+  assert.equal(digitsHtml.includes("Not published"), false);
+  assert.equal(digitsHtml.includes("Draft for Jorge"), false);
+  assert.equal(digitsHtml.includes("publish_order"), false);
+  assert.match(render("/articles"), new RegExp(digits.slug));
 
   const egg = render("/tools/lucky-egg-reveal");
   assert.match(egg, /Updated <time dateTime="2026-11-17">Nov 17, 2026<\/time>/);

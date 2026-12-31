@@ -31,9 +31,19 @@ function ArticleDetailPage() {
 
       <main className="container py-5">
         <article className="content-panel article-panel">
-          {article.published && (
+          {(article.published || article.updated) && (
             <p className="article-published">
-              Published <time dateTime={article.published}>{publishedLabel(article.published)}</time>
+              {article.published && (
+                <>
+                  Published <time dateTime={article.published}>{publishedLabel(article.published)}</time>
+                </>
+              )}
+              {article.published && article.updated ? " · " : null}
+              {article.updated && (
+                <>
+                  Updated <time dateTime={article.updated}>{publishedLabel(article.updated)}</time>
+                </>
+              )}
             </p>
           )}
           <EditorialNote />
